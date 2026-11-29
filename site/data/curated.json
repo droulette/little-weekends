@@ -1,68 +1,5 @@
 [
   {
-    "id": "ikea-holiday-28",
-    "title": "Celebrate the holidays at IKEA",
-    "date": "2026-11-28",
-    "start": "10:00",
-    "end": "15:00",
-    "city": "Emeryville",
-    "venue": "IKEA Emeryville · 4400 Shellmound St",
-    "price": "Free",
-    "min": null,
-    "max": null,
-    "cat": "Art & crafts",
-    "icon": "🎨",
-    "color": "#f4e8b7",
-    "source": "IKEA Emeryville",
-    "status": "No entry signup",
-    "url": "https://www.ikea.com/us/en/stores/events/ikea-emeryville-ca/celebrate-the-holidays-at-ikea--6366cc2f-a20c-4065-955c-1b32a69c6c2c/",
-    "desc": "Free family holiday event. The listing includes card crafting, cookie decorating and frame decorating. General entry needs no registration; individual workshops may require separate IKEA Family signup. Check the selected date’s activities.",
-    "source_id": "curated",
-    "checked_at": "2026-11-03T20:00:00Z"
-  },
-  {
-    "id": "ikea-cookies-28",
-    "title": "Holiday cookie decorating",
-    "date": "2026-11-28",
-    "start": "12:00",
-    "end": "13:00",
-    "city": "Emeryville",
-    "venue": "IKEA Emeryville · 4400 Shellmound St",
-    "price": "Free",
-    "min": 0,
-    "max": 12,
-    "cat": "Art & crafts",
-    "icon": "🎨",
-    "color": "#f4e8b7",
-    "source": "IKEA Emeryville",
-    "status": "Check registration",
-    "url": "https://www.ikea.com/us/en/stores/events/ikea-emeryville-ca/holiday-cookie-decorating--08b6d636-8a1b-4ca8-95e0-f785f3f2ded6/",
-    "desc": "Free cookie decorating for children 12 and under with an adult. IKEA Family registration and check-in required; limited capacity.",
-    "source_id": "curated",
-    "checked_at": "2026-11-03T20:00:00Z"
-  },
-  {
-    "id": "ikea-frame-28",
-    "title": "Holiday photo frame decorating",
-    "date": "2026-11-28",
-    "start": "14:30",
-    "end": "15:00",
-    "city": "Emeryville",
-    "venue": "IKEA Emeryville · 4400 Shellmound St",
-    "price": "Free",
-    "min": 0,
-    "max": 12,
-    "cat": "Art & crafts",
-    "icon": "🎨",
-    "color": "#f4e8b7",
-    "source": "IKEA Emeryville",
-    "status": "Check registration",
-    "url": "https://www.ikea.com/us/en/stores/events/ikea-emeryville-ca/holiday-photo-frame-decorating--4fa55662-8eba-4569-ab05-952bdd4e905b/",
-    "desc": "Create a holiday frame with supplies included. Children 12 and under with an adult. IKEA Family registration and check-in required; one frame per membership, while supplies last. Availability or waitlist may vary by date.",
-    "source_id": "curated",
-    "checked_at": "2026-11-03T20:00:00Z"
-  },
-  {
     "id": "ikea-holiday-29",
     "title": "Celebrate the holidays at IKEA",
     "date": "2026-11-29",
@@ -381,18 +318,19 @@
     "cat": "Stories & play",
     "icon": "🧸",
     "color": "#dce8dd",
-    "source": "City of El Cerrito · winter market",
+    "source": "City of El Cerrito · Chamber and local calendar",
     "source_id": "curated",
     "status": "Organizer and local calendar",
     "url": "https://www.elcerrito.gov/1677/El-Cerrito-Winter-Market/",
-    "desc": "Outdoor seasonal market December 6, noon–4pm, with local makers, live music and food vendors. The current City flyer and independent calendar now agree on 10870 San Pablo Avenue near City Hall. Free family admission is listed by GoBayArea; purchases cost extra. No numeric age limits or dedicated children’s activities are published.",
+    "desc": "Outdoor seasonal market December 6, noon–4pm, with local makers, music and food vendors. The City event page, exact Chamber listing and local calendar support the Hana Gardens location at 10870 San Pablo Avenue next to City Hall. GoBayArea lists free family admission; purchases cost extra. No numeric age limits, dedicated children’s activities or registration availability are published.",
     "price_basis": "GoBayArea explicitly lists free family-friendly admission.",
     "evidence_urls": [
       "https://www.elcerrito.gov/1677/El-Cerrito-Winter-Market/",
       "https://www.elcerrito.gov/ImageRepository/Document?documentID=24110",
-      "https://gobayarea.com/events/el-cerrito-winter-market"
+      "https://gobayarea.com/events/el-cerrito-winter-market",
+      "https://www.elcerritochamber.org/event-6930379"
     ],
-    "checked_at": "2026-11-16T16:32:13.009110+00:00"
+    "checked_at": "2026-11-29T16:39:47.168626+00:00"
   },
   {
     "id": "jls-santa-2026-12-12",
@@ -860,33 +798,6 @@
     "alternate_ids": [
       "event-0c46643166116da98c"
     ]
-  },
-  {
-    "id": "3crosses-story-crafts-2026-11-28",
-    "title": "Christmas Village: storytime & crafts",
-    "date": "2026-11-28",
-    "start": "17:00",
-    "end": "19:30",
-    "city": "Castro Valley",
-    "venue": "3Crosses Church · Neighborhood Coffee, 20600 John Drive",
-    "price": "Free",
-    "min": null,
-    "max": null,
-    "cat": "Art & crafts",
-    "icon": "🎨",
-    "color": "#e6e9db",
-    "source": "3Crosses Christmas Village · organizer and 510 Families",
-    "source_id": "curated",
-    "status": "Organizer and local calendar",
-    "url": "https://www.3crosseschristmasvillage.com/",
-    "desc": "Free family entry, Christmas stories and festive crafts inside Neighborhood Coffee. Two activity blocks: storytime 5–5:30pm followed by crafts 5:30–6pm; storytime 6:30–7pm followed by crafts 7–7:30pm, with a break between blocks. Skating, train rides, food and shopping cost extra. Numeric age bounds and registration availability are not published.",
-    "evidence_urls": [
-      "https://www.3crosseschristmasvillage.com/",
-      "https://www.3crosses.church/events/3cchristmasvillage",
-      "https://www.510families.com/christmas-3crosses-church/"
-    ],
-    "price_basis": "Church organizer confirms free family admission; 510 Families independently specifies free entry, storytime and the craft table.",
-    "checked_at": "2026-11-21T16:07:04.095280+00:00"
   },
   {
     "id": "3crosses-story-crafts-2026-12-05",
