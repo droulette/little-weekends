@@ -28,6 +28,8 @@ Supported cities: Oakland, Emeryville, Berkeley, Albany, Alameda, El Cerrito, Sa
 
 Collection checks `robots.txt`, throttles public requests, and does not log in, use private accounts, bypass blocks, or invent missing dates, times, prices, or age limits. Third-party markup can change. A refresh is not a guarantee an event is still happening or has registration space.
 
+IKEA's zero-cost reservation metadata does not establish free meal admission: buffet or dinner listings with an explicit nonzero adult ticket price are excluded. Optional paid meals do not exclude a separate free craft session.
+
 A failed refresh retains recent events and shows the failure. Imported listings become stale after seven days without confirmation and expire after fourteen. Hand-checked starter cards remain until their date passes, with an older-listing label after seven days. The collector scans a bounded window, so absence from one run does not imply cancellation. Explicit cancellations on refreshed library records are removed; a successful full IKEA snapshot replaces prior IKEA sessions. Other listings age out if they cannot be reconfirmed.
 
 ## Run locally

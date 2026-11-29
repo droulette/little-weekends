@@ -263,6 +263,11 @@ def parse_ikea(html, source):
         details = item['eventDetails'].get('en', {})
         title = details.get('eventName', '')
         description = clean(details.get('eventDescription') or details.get('eventIntroduction'))
+        # A $0 online reservation can still require paid meal tickets in-store.
+        # Explicit adult meal admission takes precedence over reservation metadata.
+        if re.search(r'\b(?:buffet|dinner)\b', title, re.I) and re.search(
+                r'\$\s*(?:[1-9]\d*(?:\.\d+)?|0\.\d*[1-9]\d*)\s*(?:for\s+)?adults?\b', description, re.I):
+            continue
         if not FAMILY.search(title+' '+description) or ADULT.search(title+' '+description):
             continue
         # Giveaways alone aren't an activity to plan a family outing around.

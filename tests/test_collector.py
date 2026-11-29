@@ -102,6 +102,18 @@ class CollectTests(unittest.TestCase):
         item=ikea_fixture();item['price']['amount']=5
         self.assertEqual(parse_ikea(ikea_html(item),IKEA),[])
 
+    def test_ikea_zero_cost_reservation_does_not_make_paid_buffet_free(self):
+        item=ikea_fixture()
+        item['eventDetails']['en'].update(
+            eventName='Julbord Buffet - Tickets on sale now (in store)',
+            eventDescription='Family holiday buffet. Tickets are $19.99 for adults / $9.99 for kids.')
+        self.assertEqual(parse_ikea(ikea_html(item),IKEA),[])
+
+    def test_ikea_free_craft_keeps_optional_paid_meal_separate(self):
+        item=ikea_fixture()
+        item['eventDetails']['en']['eventDescription']='Free cookie decorating for children. Optional dinner tickets are $19.99 for adults.'
+        self.assertEqual(len(parse_ikea(ikea_html(item),IKEA)),2)
+
     def test_ikea_full_capacity_and_hidden_slot(self):
         item=ikea_fixture();item['timeSlots'][0].update(registrationSettings={'maxRegistrationCount':2},currentRegistrationCount=2)
         item['timeSlots'][1]['visibilityState']='CANCELLED'
