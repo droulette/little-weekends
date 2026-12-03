@@ -268,7 +268,9 @@ def parse_ikea(html, source):
         if re.search(r'\b(?:buffet|dinner)\b', title, re.I) and re.search(
                 r'\$\s*(?:[1-9]\d*(?:\.\d+)?|0\.\d*[1-9]\d*)\s*(?:for\s+)?adults?\b', description, re.I):
             continue
-        if not FAMILY.search(title+' '+description) or ADULT.search(title+' '+description):
+        # The loyalty program's name alone is not evidence of a kids' activity.
+        family_text = re.sub(r'\bIKEA\s+Family\b', 'IKEA membership', title+' '+description, flags=re.I)
+        if not FAMILY.search(family_text) or ADULT.search(title+' '+description):
             continue
         # Giveaways alone aren't an activity to plan a family outing around.
         if re.search('giveaway', title, re.I):

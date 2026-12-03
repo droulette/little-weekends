@@ -102,6 +102,18 @@ class CollectTests(unittest.TestCase):
         item=ikea_fixture();item['price']['amount']=5
         self.assertEqual(parse_ikea(ikea_html(item),IKEA),[])
 
+    def test_ikea_membership_name_does_not_make_sales_workshop_family_activity(self):
+        item=ikea_fixture()
+        item['eventDetails']['en'].update(eventName='Kitchen Services Workshop',
+            eventDescription='Plan the kitchen of your dreams with our specialists. Must be an IKEA Family member to register.')
+        self.assertEqual(parse_ikea(ikea_html(item),IKEA),[])
+
+    def test_ikea_membership_with_explicit_family_activity_is_kept(self):
+        item=ikea_fixture()
+        item['eventDetails']['en'].update(eventName='Gingerbread house decorating',
+            eventDescription='Gather the entire family to decorate a house. One per IKEA Family membership.')
+        self.assertEqual(len(parse_ikea(ikea_html(item),IKEA)),2)
+
     def test_ikea_zero_cost_reservation_does_not_make_paid_buffet_free(self):
         item=ikea_fixture()
         item['eventDetails']['en'].update(
