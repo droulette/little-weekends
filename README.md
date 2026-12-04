@@ -69,6 +69,8 @@ The workflow runs on changes to `main`, manual dispatch, and daily at **14:23 UT
 
 Collection and deployment happen in the same workflow. This matters because a commit made with `GITHUB_TOKEN` does not trigger a separate push workflow. The scheduled job records the new feed, then deploys it directly. An all-source outage still publishes retained data with error statuses, then marks the workflow failed.
 
+Queued publishing runs check out the latest `main` when they start, so an earlier run's feed commit is included before tests and collection. Pushes remain non-forced; a separate edit during a running collection can still cause a visible push rejection.
+
 ## Files to learn from
 
 - `site/index.html`: page layout and styles.

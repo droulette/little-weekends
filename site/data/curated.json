@@ -77,15 +77,19 @@
     "cat": "Building",
     "icon": "🚂",
     "color": "#e9e1d2",
-    "source": "Home Depot program · 510 Families Emeryville listing",
+    "source": "Home Depot Emeryville · organizer and 510 Families",
     "status": "Check registration",
-    "url": "https://www.510families.com/calendar/kids-workshop-snow-globe/",
-    "desc": "Free Holiday Train workshop December 5, 9am–noon, at Home Depot Emeryville, supported by the national project schedule and an exact local calendar listing. Adult accompaniment required. The national program is designed for ages 5–12; four-year-old participation is not confirmed. Tools and materials are provided while supplies last. Current registration availability has not been verified.",
+    "url": "https://www.homedepot.com/l/Emeryville/CA/Emeryville/94608/627",
+    "desc": "Free Holiday Train workshop December 5, 9am–noon, at Home Depot Emeryville, now confirmed by the local store’s own dated workshop FAQ and an exact local calendar listing. Adult accompaniment required. The national program is designed for ages 5–12; four-year-old participation is not confirmed. Supplies are limited. Current registration availability has not been verified.",
     "source_id": "curated",
-    "checked_at": "2026-11-19T16:52:01.474729+00:00",
-    "price_basis": "Free workshop with adult accompaniment, supported by the national program and an Emeryville-specific local calendar.",
+    "checked_at": "2026-12-04T16:20:53.962675+00:00",
+    "price_basis": "Emeryville store explicitly advertises the free December 5 workshop; 510 Families confirms Free admission and adult accompaniment for this local session.",
     "evidence_urls": [
       "https://www.homedepot.com/c/kids-workshop",
+      "https://www.510families.com/calendar/kids-workshop-snow-globe/",
+      "https://www.homedepot.com/l/Emeryville/CA/Emeryville/94608/627"
+    ],
+    "also_listed_at": [
       "https://www.510families.com/calendar/kids-workshop-snow-globe/"
     ]
   },

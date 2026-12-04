@@ -25,6 +25,9 @@ jobs:
       collection_failed: ${{ steps.collection.outcome == 'failure' }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          # A queued run may start after an earlier run committed a newer feed.
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
