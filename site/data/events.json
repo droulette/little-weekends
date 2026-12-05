@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T22:02:24.228877+00:00",
-  "last_successful_collection": "2026-12-04T22:02:24.228877+00:00",
+  "generated_at": "2026-12-05T16:17:01.085037+00:00",
+  "last_successful_collection": "2026-12-05T16:17:01.085037+00:00",
   "sources": [
     {
       "id": "ikea",
       "name": "IKEA Emeryville",
       "url": "https://www.ikea.com/us/en/stores/emeryville/",
       "mode": "automatic",
-      "last_success": "2026-12-04T22:02:24.228877+00:00",
-      "last_attempt": "2026-12-04T22:02:24.228877+00:00",
+      "last_success": "2026-12-05T16:17:01.085037+00:00",
+      "last_attempt": "2026-12-05T16:17:01.085037+00:00",
       "state": "ok",
       "count": 7,
       "note": "Official Emeryville store data; only free family activities."
@@ -20,20 +20,19 @@
       "url": "https://oaklandlibrary.bibliocommons.com/v2/events?locations=TMA",
       "mode": "automatic",
       "last_success": "2026-12-04T22:02:24.228877+00:00",
-      "last_attempt": "2026-12-04T22:02:24.228877+00:00",
-      "state": "ok",
-      "count": 50,
-      "note": "First 6 pages of the Temescal-filtered calendar; Temescal Branch only; children/family audiences."
+      "last_attempt": "2026-12-05T16:17:01.085037+00:00",
+      "state": "error",
+      "note": "Could not refresh (HTTPError); retained recent listings. Check the source directly."
     },
     {
       "id": "alamedakids",
       "name": "Alameda Kids · free family events",
       "url": "https://www.alamedakids.org/calendar",
       "mode": "automatic",
-      "last_success": "2026-12-04T22:02:24.228877+00:00",
-      "last_attempt": "2026-12-04T22:02:24.228877+00:00",
+      "last_success": "2026-12-05T16:17:01.085037+00:00",
+      "last_attempt": "2026-12-05T16:17:01.085037+00:00",
       "state": "ok",
-      "count": 33,
+      "count": 30,
       "note": "Free local family events, including festivals, workshops, and San Leandro / Castro Valley activities."
     },
     {
@@ -42,8 +41,8 @@
       "url": "https://www.510families.com/feed/",
       "mode": "automatic",
       "kind": "articles",
-      "last_success": "2026-12-04T22:02:24.228877+00:00",
-      "last_attempt": "2026-12-04T22:02:24.228877+00:00",
+      "last_success": "2026-12-05T16:17:01.085037+00:00",
+      "last_attempt": "2026-12-05T16:17:01.085037+00:00",
       "state": "ok",
       "count": 3,
       "note": "Publisher RSS: recent weekend and budget articles, not a calendar feed. Article publication dates are not event dates; guides can include paid ideas."
@@ -53,8 +52,8 @@
       "name": "SF Funcheap · East Bay",
       "url": "https://sf.funcheap.com/region/east-bay/",
       "mode": "automatic",
-      "last_success": "2026-12-04T22:02:24.228877+00:00",
-      "last_attempt": "2026-12-04T22:02:24.228877+00:00",
+      "last_success": "2026-12-05T16:17:01.085037+00:00",
+      "last_attempt": "2026-12-05T16:17:01.085037+00:00",
       "state": "ok",
       "count": 0,
       "note": "Family-keyword candidates only; events without a structured local address are skipped."
@@ -97,118 +96,6 @@
     }
   ],
   "events": [
-    {
-      "id": "emeryville-tree-parade-2026",
-      "title": "Emeryville tree lighting & holiday parade",
-      "date": "2026-12-04",
-      "start": "16:30",
-      "end": "19:00",
-      "city": "Emeryville",
-      "venue": "Emeryville City Hall · 1333 Park Ave, then Bay Street",
-      "price": "Free",
-      "min": null,
-      "max": null,
-      "cat": "Celebrations",
-      "icon": "🎉",
-      "color": "#f0e3ca",
-      "source": "Bay Street Emeryville · 510 Families",
-      "source_id": "curated",
-      "status": "Organizer and local calendar",
-      "url": "https://baystreetemeryville.com/events/2026-tree-lighting-celebration/",
-      "desc": "Free City Hall tree lighting and car-free parade toward Bay Street on December 4, starting at 4:30pm. The current 510 Families outing ends at 7pm; the separate Bay Street market continues until 9pm. Bay Street tree lighting is at 6:15pm. Food, shopping and garage parking cost extra; Santa photo pricing is not confirmed. No numeric age limits are published.",
-      "checked_at": "2026-11-30T16:51:16.255466+00:00",
-      "also_listed_at": [
-        "https://www.510families.com/calendar/tree-lighting/"
-      ],
-      "price_basis": "510 Families explicitly lists Free admission; Bay Street independently confirms the December 4 community program.",
-      "evidence_urls": [
-        "https://baystreetemeryville.com/events/2026-tree-lighting-celebration/",
-        "https://www.510families.com/calendar/tree-lighting/"
-      ],
-      "stale": false,
-      "alternate_ids": [],
-      "listings": [
-        {
-          "source_id": "curated",
-          "source": "Bay Street Emeryville · 510 Families",
-          "url": "https://baystreetemeryville.com/events/2026-tree-lighting-celebration/",
-          "checked_at": "2026-11-30T16:51:16.255466+00:00"
-        }
-      ]
-    },
-    {
-      "id": "event-267f3242551803f2a5",
-      "title": "Castro Valley - Christmas Tree Lighting",
-      "date": "2026-12-04",
-      "start": "17:00",
-      "end": "20:00",
-      "city": "Castro Valley",
-      "venue": "Castro Valley Shopping Center, 3389 Village Dr., Castro Valley",
-      "price": "Free",
-      "min": null,
-      "max": null,
-      "cat": "Stories & play",
-      "icon": "🧸",
-      "color": "#dce8dd",
-      "source": "Alameda Kids · free family events",
-      "source_id": "alamedakids",
-      "status": "Local family calendar",
-      "url": "https://www.alamedakids.org/castro-valley-christmas-tree-lighting",
-      "desc": "Celebrate the holiday season at Castro Village’s Annual Christmas Tree Lighting Event. The festive evening features holiday music, live entertainment, and free photos with Santa Claus.",
-      "listings": [
-        {
-          "source_id": "alamedakids",
-          "source": "Alameda Kids · free family events",
-          "url": "https://www.alamedakids.org/castro-valley-christmas-tree-lighting",
-          "checked_at": "2026-12-04T22:02:24.228877+00:00"
-        }
-      ],
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
-      "stale": false,
-      "alternate_ids": []
-    },
-    {
-      "id": "sl-holidays-2026",
-      "title": "San Leandro - It's a Wonderful Night",
-      "date": "2026-12-04",
-      "start": "17:00",
-      "end": "21:00",
-      "city": "San Leandro",
-      "venue": "Downtown San Leandro, 320 W. Estudillo Ave., San Leandro",
-      "price": "Free",
-      "min": null,
-      "max": null,
-      "cat": "Stories & play",
-      "icon": "🧸",
-      "color": "#dce8dd",
-      "source": "Alameda Kids · free family events",
-      "source_id": "alamedakids",
-      "status": "Local family calendar",
-      "url": "https://www.alamedakids.org/san-leandro-its-wonderful-night",
-      "desc": "Join Downtown San Leandro for the annual holiday celebration. Ring in the holidays with the annual tree lighting, holiday performances, free photos with Santa, holiday train rides, kids zone, holiday market, holiday drinks, and more!",
-      "alternate_ids": [
-        "event-16b6f8af2aad4304c7"
-      ],
-      "listings": [
-        {
-          "source_id": "alamedakids",
-          "source": "Alameda Kids · free family events",
-          "url": "https://www.alamedakids.org/san-leandro-its-wonderful-night",
-          "checked_at": "2026-12-04T22:02:24.228877+00:00"
-        },
-        {
-          "source_id": "curated",
-          "source": "Downtown San Leandro · organizer and Alameda Kids",
-          "url": "https://downtownsanleandro.com/events/29th-annual-its-a-wonderful-night/",
-          "checked_at": "2026-11-27T16:18:55.646786+00:00"
-        }
-      ],
-      "also_listed_at": [
-        "https://www.alamedakids.org/san-leandro-its-wonderful-night"
-      ],
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
-      "stale": false
-    },
     {
       "id": "train",
       "title": "Holiday Train kids workshop",
@@ -350,7 +237,7 @@
           "source_id": "alamedakids",
           "source": "Alameda Kids · free family events",
           "url": "https://www.alamedakids.org/oakland-social-justice-childrens-book-fair",
-          "checked_at": "2026-12-04T22:02:24.228877+00:00"
+          "checked_at": "2026-12-05T16:17:01.085037+00:00"
         },
         {
           "source_id": "curated",
@@ -368,7 +255,7 @@
       "also_listed_at": [
         "https://www.alamedakids.org/oakland-social-justice-childrens-book-fair"
       ],
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
       "stale": false
     },
     {
@@ -629,7 +516,7 @@
           "source_id": "alamedakids",
           "source": "Alameda Kids · free family events",
           "url": "https://www.alamedakids.org/oakland-oakland-lighted-yacht-parade",
-          "checked_at": "2026-12-04T22:02:24.228877+00:00"
+          "checked_at": "2026-12-05T16:17:01.085037+00:00"
         },
         {
           "source_id": "curated",
@@ -641,7 +528,7 @@
       "also_listed_at": [
         "https://www.alamedakids.org/oakland-oakland-lighted-yacht-parade"
       ],
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
       "stale": false
     },
     {
@@ -668,10 +555,10 @@
           "source_id": "alamedakids",
           "source": "Alameda Kids · free family events",
           "url": "https://www.alamedakids.org/berkeley-sunday-storytime-1",
-          "checked_at": "2026-12-04T22:02:24.228877+00:00"
+          "checked_at": "2026-12-05T16:17:01.085037+00:00"
         }
       ],
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -699,10 +586,10 @@
           "source_id": "ikea",
           "source": "IKEA Emeryville",
           "url": "https://www.ikea.com/us/en/stores/events/ikea-emeryville-ca/pictures-with-santa--926245b9-a6c6-4f6c-a721-a5b8f4b83ea8/",
-          "checked_at": "2026-12-04T22:02:24.228877+00:00"
+          "checked_at": "2026-12-05T16:17:01.085037+00:00"
         }
       ],
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -774,7 +661,7 @@
           "source_id": "alamedakids",
           "source": "Alameda Kids · free family events",
           "url": "https://www.alamedakids.org/albany-winter-solano",
-          "checked_at": "2026-12-04T22:02:24.228877+00:00"
+          "checked_at": "2026-12-05T16:17:01.085037+00:00"
         },
         {
           "source_id": "curated",
@@ -786,7 +673,7 @@
       "also_listed_at": [
         "https://www.alamedakids.org/albany-winter-solano"
       ],
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
       "stale": false
     },
     {
@@ -882,8 +769,6 @@
       "status": "Full · check waitlist",
       "url": "https://www.ikea.com/us/en/stores/events/ikea-emeryville-ca/gingerbread-elves-and-trees-decorating--1729f1f5-73f2-47fa-aeae-cb97da472638/",
       "desc": "IKEA Family signup required. We provide the candy, icing, & house* and even clean up the mess! All you have to do is bring the creativity and joy. Gather the entire family for this Swedish holiday tradition. Join us on Sunday, December 6th and Saturday, December 19th from 3 PM - 4 PM in IKEA's Dining Department, located on level 2: Showroom, to decorate and bring home your own gingerbread elves and trees. One set of gingerbread elves and one gingerbread tree set provided per IKEA Family Membership. *While supplies last. Supplies cannot be provided for crafters who are not present. This event i",
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
-      "stale": false,
       "alternate_ids": [
         "event-c6cc1c74b81329c872"
       ],
@@ -892,9 +777,11 @@
           "source_id": "ikea",
           "source": "IKEA Emeryville",
           "url": "https://www.ikea.com/us/en/stores/events/ikea-emeryville-ca/gingerbread-elves-and-trees-decorating--1729f1f5-73f2-47fa-aeae-cb97da472638/",
-          "checked_at": "2026-12-04T22:02:24.228877+00:00"
+          "checked_at": "2026-12-05T16:17:01.085037+00:00"
         }
-      ]
+      ],
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
+      "stale": false
     },
     {
       "id": "bay-street-chanukah-2026",
@@ -923,7 +810,7 @@
           "source_id": "alamedakids",
           "source": "Alameda Kids · free family events",
           "url": "https://www.alamedakids.org/emeryville-chanukah-celebration-0",
-          "checked_at": "2026-12-04T22:02:24.228877+00:00"
+          "checked_at": "2026-12-05T16:17:01.085037+00:00"
         },
         {
           "source_id": "curated",
@@ -936,7 +823,7 @@
         "https://www.510families.com/calendar/chanukah-celebration/",
         "https://www.alamedakids.org/emeryville-chanukah-celebration-0"
       ],
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
       "stale": false
     },
     {
@@ -963,10 +850,10 @@
           "source_id": "alamedakids",
           "source": "Alameda Kids · free family events",
           "url": "https://www.alamedakids.org/oakland-piedmont-avenue-tree-lighting",
-          "checked_at": "2026-12-04T22:02:24.228877+00:00"
+          "checked_at": "2026-12-05T16:17:01.085037+00:00"
         }
       ],
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -997,7 +884,7 @@
           "source_id": "alamedakids",
           "source": "Alameda Kids · free family events",
           "url": "https://www.alamedakids.org/alameda-alameda-community-menorah-lighting",
-          "checked_at": "2026-12-04T22:02:24.228877+00:00"
+          "checked_at": "2026-12-05T16:17:01.085037+00:00"
         },
         {
           "source_id": "curated",
@@ -1010,7 +897,7 @@
         "https://www.510families.com/calendar/alameda-community-menorah-lighting/",
         "https://www.alamedakids.org/alameda-alameda-community-menorah-lighting"
       ],
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
       "stale": false
     },
     {
@@ -1173,10 +1060,10 @@
           "source_id": "alamedakids",
           "source": "Alameda Kids · free family events",
           "url": "https://www.alamedakids.org/alameda-holiday-celebration-santa",
-          "checked_at": "2026-12-04T22:02:24.228877+00:00"
+          "checked_at": "2026-12-05T16:17:01.085037+00:00"
         }
       ],
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1426,10 +1313,10 @@
           "source_id": "alamedakids",
           "source": "Alameda Kids · free family events",
           "url": "https://www.alamedakids.org/berkeley-sunday-storytime-1",
-          "checked_at": "2026-12-04T22:02:24.228877+00:00"
+          "checked_at": "2026-12-05T16:17:01.085037+00:00"
         }
       ],
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1623,10 +1510,10 @@
           "source_id": "ikea",
           "source": "IKEA Emeryville",
           "url": "https://www.ikea.com/us/en/stores/events/ikea-emeryville-ca/pictures-with-santa--926245b9-a6c6-4f6c-a721-a5b8f4b83ea8/",
-          "checked_at": "2026-12-04T22:02:24.228877+00:00"
+          "checked_at": "2026-12-05T16:17:01.085037+00:00"
         }
       ],
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1764,10 +1651,10 @@
           "source_id": "ikea",
           "source": "IKEA Emeryville",
           "url": "https://www.ikea.com/us/en/stores/events/ikea-emeryville-ca/wrap-learn-gift-wrapping-workshop--65555239-0af6-4b73-971b-61fec2df2825/",
-          "checked_at": "2026-12-04T22:02:24.228877+00:00"
+          "checked_at": "2026-12-05T16:17:01.085037+00:00"
         }
       ],
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1795,10 +1682,10 @@
           "source_id": "alamedakids",
           "source": "Alameda Kids · free family events",
           "url": "https://www.alamedakids.org/albany-movie-hall-moana",
-          "checked_at": "2026-12-04T22:02:24.228877+00:00"
+          "checked_at": "2026-12-05T16:17:01.085037+00:00"
         }
       ],
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1821,8 +1708,6 @@
       "status": "Full · check waitlist",
       "url": "https://www.ikea.com/us/en/stores/events/ikea-emeryville-ca/gingerbread-elves-and-trees-decorating--1729f1f5-73f2-47fa-aeae-cb97da472638/",
       "desc": "IKEA Family signup required. We provide the candy, icing, & house* and even clean up the mess! All you have to do is bring the creativity and joy. Gather the entire family for this Swedish holiday tradition. Join us on Sunday, December 6th and Saturday, December 19th from 3 PM - 4 PM in IKEA's Dining Department, located on level 2: Showroom, to decorate and bring home your own gingerbread elves and trees. One set of gingerbread elves and one gingerbread tree set provided per IKEA Family Membership. *While supplies last. Supplies cannot be provided for crafters who are not present. This event i",
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
-      "stale": false,
       "alternate_ids": [
         "event-2467d583556f24bc94"
       ],
@@ -1831,9 +1716,11 @@
           "source_id": "ikea",
           "source": "IKEA Emeryville",
           "url": "https://www.ikea.com/us/en/stores/events/ikea-emeryville-ca/gingerbread-elves-and-trees-decorating--1729f1f5-73f2-47fa-aeae-cb97da472638/",
-          "checked_at": "2026-12-04T22:02:24.228877+00:00"
+          "checked_at": "2026-12-05T16:17:01.085037+00:00"
         }
-      ]
+      ],
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
+      "stale": false
     },
     {
       "id": "3crosses-story-crafts-2026-12-19",
@@ -1897,10 +1784,10 @@
           "source_id": "alamedakids",
           "source": "Alameda Kids · free family events",
           "url": "https://www.alamedakids.org/berkeley-sunday-storytime-1",
-          "checked_at": "2026-12-04T22:02:24.228877+00:00"
+          "checked_at": "2026-12-05T16:17:01.085037+00:00"
         }
       ],
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1999,10 +1886,10 @@
           "source_id": "alamedakids",
           "source": "Alameda Kids · free family events",
           "url": "https://www.alamedakids.org/berkeley-sunday-storytime-1",
-          "checked_at": "2026-12-04T22:02:24.228877+00:00"
+          "checked_at": "2026-12-05T16:17:01.085037+00:00"
         }
       ],
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -3513,10 +3400,10 @@
           "source_id": "ikea",
           "source": "IKEA Emeryville",
           "url": "https://www.ikea.com/us/en/stores/events/ikea-emeryville-ca/gnome-in-the-home-scavenger-hunt--e0ddf204-25eb-4cc0-8b87-ad4eae9adc07/",
-          "checked_at": "2026-12-04T22:02:24.228877+00:00"
+          "checked_at": "2026-12-05T16:17:01.085037+00:00"
         }
       ],
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -3547,10 +3434,10 @@
           "source_id": "ikea",
           "source": "IKEA Emeryville",
           "url": "https://www.ikea.com/us/en/stores/events/ikea-emeryville-ca/holiday-toy-drive-at-ikea-emeryville--daedd05a-8274-4329-998d-2d83f9b420c6/",
-          "checked_at": "2026-12-04T22:02:24.228877+00:00"
+          "checked_at": "2026-12-05T16:17:01.085037+00:00"
         }
       ],
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -3582,15 +3469,15 @@
         "https://www.510families.com/holiday-lights-oakland/"
       ],
       "price_basis": "Organizer explicitly states no charge; Bay Area Parent independently lists FREE admission in its November 20, 2026 guide.",
-      "checked_at": "2026-11-22T16:37:44.904468+00:00",
-      "stale": true,
+      "checked_at": "2026-12-05T16:14:44.904817+00:00",
+      "stale": false,
       "alternate_ids": [],
       "listings": [
         {
           "source_id": "curated",
           "source": "Mountain View Cemetery · organizer and Bay Area Parent",
           "url": "https://www.mountainviewcemetery.org/events/18th-holiday-circle-of-lights",
-          "checked_at": "2026-11-22T16:37:44.904468+00:00"
+          "checked_at": "2026-12-05T16:14:44.904817+00:00"
         }
       ]
     }
@@ -3601,7 +3488,7 @@
       "title": "Where to Mail Your Letters to Santa",
       "url": "https://www.510families.com/letters-to-santa/",
       "published_at": "2026-12-04T18:29:01+00:00",
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
       "source": "510 Families",
       "source_id": "510",
       "summary": "Here's how to send your children's letters to Santa Claus, some with special mailboxes to the North Pole and some ways even easier! The post Where to Mail Your Letters to Santa appeared first on 510 Families .",
@@ -3621,7 +3508,7 @@
       "title": "Best East Bay Holiday Lights: Alameda’s Christmas Tree Lane",
       "url": "https://www.510families.com/alamedas-christmas-tree-lane/",
       "published_at": "2026-12-03T20:50:52+00:00",
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
       "source": "510 Families",
       "source_id": "510",
       "summary": "The best holiday lights in the East Bay are on Christmas Tree Lane in Alameda where the neighbors create a magical holiday experience. The post Best East Bay Holiday Lights: Alameda’s Christmas Tree Lane appeared first on 510 Families .",
@@ -3641,7 +3528,7 @@
       "title": "Fun Things To Do in the East Bay this Weekend: Dec. 5 – 6",
       "url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
       "published_at": "2026-12-02T17:10:18+00:00",
-      "checked_at": "2026-12-04T22:02:24.228877+00:00",
+      "checked_at": "2026-12-05T16:17:01.085037+00:00",
       "source": "510 Families",
       "source_id": "510",
       "summary": "The weekend again? Every week, Tiffany, mom to three young ones, chooses her favorite activities and events. The post Fun Things To Do in the East Bay this Weekend: Dec. 5 – 6 appeared first on 510 Families .",
@@ -3654,54 +3541,13 @@
   "note": "Public, free family listings. Collection is bounded and may miss events. Check organizer details before attending.",
   "collection_summary": {
     "previous_count": 102,
-    "current_count": 102,
-    "added": 2,
-    "removed_expired": 0,
-    "removed_other": 2,
-    "retained_unchecked": 31
+    "current_count": 99,
+    "added": 0,
+    "removed_expired": 3,
+    "removed_other": 0,
+    "retained_unchecked": 80
   },
   "collection_history": [
-    {
-      "generated_at": "2026-11-20T16:53:50.467341+00:00",
-      "event_count": 95,
-      "sources": [
-        {
-          "id": "ikea",
-          "name": "IKEA Emeryville",
-          "state": "ok",
-          "count": 13,
-          "unit": "events"
-        },
-        {
-          "id": "opl",
-          "name": "Temescal Branch Library",
-          "state": "ok",
-          "count": 53,
-          "unit": "events"
-        },
-        {
-          "id": "alamedakids",
-          "name": "Alameda Kids · free family events",
-          "state": "ok",
-          "count": 12,
-          "unit": "events"
-        },
-        {
-          "id": "510",
-          "name": "510 Families · RSS guides",
-          "state": "ok",
-          "count": 5,
-          "unit": "guides"
-        },
-        {
-          "id": "funcheap",
-          "name": "SF Funcheap · East Bay",
-          "state": "ok",
-          "count": 0,
-          "unit": "events"
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-20T21:52:08.320918+00:00",
       "event_count": 95,
@@ -4873,6 +4719,47 @@
           "name": "Alameda Kids · free family events",
           "state": "ok",
           "count": 33,
+          "unit": "events"
+        },
+        {
+          "id": "510",
+          "name": "510 Families · RSS guides",
+          "state": "ok",
+          "count": 3,
+          "unit": "guides"
+        },
+        {
+          "id": "funcheap",
+          "name": "SF Funcheap · East Bay",
+          "state": "ok",
+          "count": 0,
+          "unit": "events"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-05T16:17:01.085037+00:00",
+      "event_count": 99,
+      "sources": [
+        {
+          "id": "ikea",
+          "name": "IKEA Emeryville",
+          "state": "ok",
+          "count": 7,
+          "unit": "events"
+        },
+        {
+          "id": "opl",
+          "name": "Temescal Branch Library",
+          "state": "error",
+          "count": null,
+          "unit": "events"
+        },
+        {
+          "id": "alamedakids",
+          "name": "Alameda Kids · free family events",
+          "state": "ok",
+          "count": 30,
           "unit": "events"
         },
         {
