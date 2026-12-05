@@ -102,6 +102,40 @@ class CollectTests(unittest.TestCase):
         item=ikea_fixture();item['price']['amount']=5
         self.assertEqual(parse_ikea(ikea_html(item),IKEA),[])
 
+    def test_ikea_renamed_slug_preserves_each_exact_session_id(self):
+        old=parse_ikea(ikea_html(ikea_fixture()),IKEA)
+        root='https://www.ikea.com/us/en/stores/events/ikea-emeryville-ca/'
+        uuid='1729f1f5-73f2-47fa-aeae-cb97da472638'
+        for e in old:e['url']=root+'old-name--'+uuid+'/'
+        fresh=copy.deepcopy(old)
+        for i,e in enumerate(fresh):
+            e.update(id='new-'+str(i),title='Gingerbread Elves and Trees decorating',url=root+'new-name--'+uuid+'/')
+        merged=merge_events(old,[],fresh,NOW,full_sources={'ikea'})
+        self.assertEqual({e['id'] for e in merged},{e['id'] for e in old})
+        self.assertTrue(all(e['title']=='Gingerbread Elves and Trees decorating' for e in merged))
+
+    def test_ikea_renamed_slug_does_not_guess_changed_sessions_or_query_ids(self):
+        old=parse_ikea(ikea_html(ikea_fixture()),IKEA)[0]
+        root='https://www.ikea.com/us/en/stores/events/ikea-emeryville-ca/'
+        uuid='1729f1f5-73f2-47fa-aeae-cb97da472638'
+        old['url']=root+'old-name--'+uuid+'/'
+        for changes in [dict(start='14:00',end='15:00'),dict(date='2026-12-01'),
+                        dict(url=root+'new-name--'+uuid+'/?session=other'),
+                        dict(url=root+'new-name--11111111-1111-1111-1111-111111111111/')]:
+            fresh=dict(old,id='new',title='Renamed activity',url=root+'new-name--'+uuid+'/')
+            fresh.update(changes)
+            merged=merge_events([old],[],[fresh],NOW,full_sources={'ikea'})
+            self.assertEqual([e['id'] for e in merged],['new'])
+
+    def test_ikea_renamed_slug_does_not_guess_ambiguous_prior_records(self):
+        old=parse_ikea(ikea_html(ikea_fixture()),IKEA)[0]
+        root='https://www.ikea.com/us/en/stores/events/ikea-emeryville-ca/'
+        uuid='1729f1f5-73f2-47fa-aeae-cb97da472638'
+        old['url']=root+'old-name--'+uuid+'/'
+        fresh=dict(old,id='new',title='Renamed activity',url=root+'new-name--'+uuid+'/')
+        merged=merge_events([old,dict(old,id='ambiguous')],[],[fresh],NOW,full_sources={'ikea'})
+        self.assertEqual([e['id'] for e in merged],['new'])
+
     def test_ikea_membership_name_does_not_make_sales_workshop_family_activity(self):
         item=ikea_fixture()
         item['eventDetails']['en'].update(eventName='Kitchen Services Workshop',

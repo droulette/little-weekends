@@ -601,6 +601,27 @@ def reconcile_previous_ids(previous, fresh):
             index,new=news[0];old=olds[0]
             if not urlparse(old['url']).query and urlparse(new['url']).query and norm(old['title'])==norm(new['title']) and norm(old['venue'])==norm(new['venue']) and old['city']==new['city']:
                 matches.setdefault(index,old['id'])
+    # IKEA's readable URL slug can change when an activity is renamed. Keep
+    # exact session IDs only when its official event UUID remains unchanged.
+    def ikea_slot(e):
+        if e.get('source_id') != 'ikea':return None
+        u = urlparse(canonical(e['url']))
+        if u.hostname != 'www.ikea.com' or not u.path.startswith('/us/en/stores/events/ikea-emeryville-ca/'):
+            return None
+        match = re.search(r'--([0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12})$', u.path, re.I)
+        if not match:return None
+        return (match[1].lower(), e['date'], e['start'], u.query)
+    old_ikea, new_ikea = {}, {}
+    for e in previous:
+        key = ikea_slot(e)
+        if key:old_ikea.setdefault(key, []).append(e)
+    for index,e in enumerate(fresh):
+        key = ikea_slot(e)
+        if key and not e.get('cancelled'):new_ikea.setdefault(key, []).append((index,e))
+    for key,olds in old_ikea.items():
+        news = new_ikea.get(key, [])
+        if len(olds)==len(news)==1:
+            matches.setdefault(news[0][0], olds[0]['id'])
     # Library event detail URLs are unique; handle an unambiguous date move.
     old_lib,new_lib={},{}
     for e in previous:

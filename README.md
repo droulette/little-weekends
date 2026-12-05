@@ -236,3 +236,5 @@ Discover excludes past dates even when the weekend-only filter is unchecked.
   checks and render successfully before it replaces the last good cache. Invalid
   fresh feeds fall back to a validated cache; a previously corrupted cache is
   rejected and shown as a load failure instead of crashing the page.
+
+IKEA activity renames preserve saved IDs when the official event UUID and exact date/start session are unchanged and match uniquely. Changed dates, times, event UUIDs, non-marketing query parameters, and ambiguous matches are not inferred across renamed URLs.
