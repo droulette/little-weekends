@@ -23,6 +23,7 @@ jobs:
       contents: write
     outputs:
       collection_failed: ${{ steps.collection.outcome == 'failure' }}
+      sanity_failed: ${{ steps.sanity_sync.outcome == 'failure' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -72,6 +73,17 @@ jobs:
             git commit -m 'Refresh public family event listings'
             git push
           fi
+      - name: Sync validated events to Sanity (optional)
+        id: sanity_sync
+        continue-on-error: true
+        env:
+          SANITY_WRITE_TOKEN: ${{ secrets.SANITY_WRITE_TOKEN }}
+        run: |
+          if [ -z "$SANITY_WRITE_TOKEN" ]; then
+            echo 'Sanity sync skipped: SANITY_WRITE_TOKEN is not configured.'
+            exit 0
+          fi
+          python scripts/sync_sanity.py --apply
       - name: Upload site
         uses: actions/upload-pages-artifact@v4
         with:
@@ -96,3 +108,9 @@ jobs:
           echo 'All automatic sources failed. The retained feed was published with failure status.'
           exit 1
 
+
+      - name: Report Sanity sync failure after publishing JSON
+        if: always() && needs.collect.outputs.sanity_failed == 'true'
+        run: |
+          echo 'Sanity sync failed. JSON deployment was not blocked by the sync.'
+          exit 1
