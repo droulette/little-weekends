@@ -426,16 +426,16 @@ function validFeed(feed){
 }
 
 // Experimental backend: no tokens in browser code.
-const sanityMode=new URLSearchParams(location.search).get('backend')==='sanity';
+const sanityMode=typeof location!=='undefined'&&new URL(location.href).searchParams.get('backend')==='sanity';
 const feedCacheKey=sanityMode?'lw-sanity-feed-cache':'lw-feed-cache';
-const sanityQuery="*[_type == \"event\"] | order(date asc, _id asc){id,title,date,start,end,city,venue,price,min,max,cat,icon,color,source,source_id,status,url,desc,cancelled,listings[]{source_id,source,url,checked_at},checked_at,stale,alternate_ids,evidence_urls,also_listed_at,price_basis,endDate,ongoing,hoursLabel,overrides}";
+const sanityQuery="{\"sync\":*[_id == \"little-weekends-collection-sync\"][0]{generatedAt,eventIds,eventCount},\"events\":*[_type == \"event\" && _id in $ids] | order(date asc, _id asc){_id,id,title,date,start,end,city,venue,price,min,max,cat,icon,color,source,source_id,status,url,desc,cancelled,listings[]{source_id,source,url,checked_at},checked_at,stale,alternate_ids,evidence_urls,also_listed_at,price_basis,endDate,ongoing,hoursLabel,overrides}}}";
 function adaptSanityEvents(rows){
- if(!Array.isArray(rows)||!rows.length)throw Error('Empty Sanity feed');
+ if(!Array.isArray(rows))throw Error('Invalid Sanity feed');
  const seen=new Set();
  return rows.map(row=>{
   if(!row||typeof row.id!=='string'||seen.has(row.id))throw Error('Invalid Sanity event identity');
   seen.add(row.id);
-  const {overrides,...event}=row;
+  const {_id,overrides,...event}=row;
   const o=overrides||{};
   for(const k of ['title','date','start','end','city','venue','price','min','max','cat','desc','status'])if(o[k]!=null)event[k]=o[k];
   for(const k of ['alternate_ids','listings','evidence_urls','also_listed_at','endDate','ongoing','hoursLabel','price_basis'])if(event[k]==null)delete event[k];
@@ -444,11 +444,24 @@ function adaptSanityEvents(rows){
   return {event,hidden:o.hidden===true};
  }).filter(x=>!x.hidden).map(x=>x.event);
 }
-async function fetchSanityEvents(){
- const url='https://pf2hwciu.apicdn.sanity.io/v2026-12-10/data/query/production?perspective=published&query='+encodeURIComponent(sanityQuery);
+function sameEventIds(actual,expected){
+ if(!Array.isArray(actual)||actual.length!==expected.length)return false;
+ const ids=new Set(actual);
+ return ids.size===expected.length&&expected.every(id=>ids.has(id));
+}
+function validateSanitySnapshot(result,feed){
+ const ids=feed.events.map(e=>e.id);
+ const sync=result?.sync,rows=result?.events;
+ if(!sync||!Number.isFinite(Date.parse(sync.generatedAt))||Date.parse(sync.generatedAt)!==Date.parse(feed.generated_at)||sync.eventCount!==ids.length||!sameEventIds(sync.eventIds,ids))throw Error('Sanity collection is not synchronized');
+ if(!Array.isArray(rows)||!sameEventIds(rows.map(e=>e?._id),ids)||rows.some(e=>e._id!==e.id))throw Error('Incomplete Sanity event snapshot');
+ return adaptSanityEvents(rows);
+}
+async function fetchSanityEvents(feed){
+ const ids=feed.events.map(e=>e.id);
+ const url='https://pf2hwciu.apicdn.sanity.io/v2026-12-10/data/query/production?perspective=published&query='+encodeURIComponent(sanityQuery)+'&%24ids='+encodeURIComponent(JSON.stringify(ids));
  const response=await fetch(url,{credentials:'omit',signal:AbortSignal.timeout(8000)});
  if(!response.ok)throw Error('Sanity unavailable');
- return adaptSanityEvents((await response.json()).result);
+ return validateSanitySnapshot((await response.json()).result,feed);
 }
 
 async function loadFeed(){
@@ -461,11 +474,11 @@ async function loadFeed(){
   let backendLabel='JSON collection. ';
   if(sanityMode){
    try{
-    const events=await fetchSanityEvents();
+    const events=await fetchSanityEvents(feed);
     const candidate={...feed,events};
     if(!validFeed(candidate))throw Error('Invalid merged feed');
     feed=candidate;backendLabel='Sanity experimental events; source health and history refer to JSON. ';
-   }catch{backendLabel='Sanity unavailable or invalid; showing JSON fallback. '}
+   }catch{backendLabel='Sanity unavailable, invalid, or not synchronized; showing JSON fallback. '}
   }
   seed=feed.events.filter(e=>allowedLibrary(e)&&allowedSource(e));sourceStatuses=feed.sources.filter(s=>s.id!=='bn');guides=feed.guides||[];collectionSummary=validSummary(feed.collection_summary)?feed.collection_summary:null;collectionHistory=Array.isArray(feed.collection_history)?feed.collection_history.filter(validHistorySnapshot).slice(-30):[];collectionRunAt=feed.generated_at;collectionCached=false;migrateSavedIds();syncSavedSnapshots();
   const automatic=sourceStatuses.filter(s=>s.mode==='automatic'),attention=automatic.filter(s=>sourceHealth(s).attention);
