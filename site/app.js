@@ -471,7 +471,7 @@ async function loadFeed(){
   const response=await fetch('./data/events.json',{cache:'no-store'});
   if(!response.ok)throw Error('Feed unavailable');
   let feed=await response.json();if(!validFeed(feed))throw Error('Invalid feed');
-  let backendLabel='JSON collection. ';
+  let backendLabel='';
   if(sanityMode){
    try{
     const events=await fetchSanityEvents(feed);
@@ -483,7 +483,7 @@ async function loadFeed(){
   seed=feed.events.filter(e=>allowedLibrary(e)&&allowedSource(e));sourceStatuses=feed.sources.filter(s=>s.id!=='bn');guides=feed.guides||[];collectionSummary=validSummary(feed.collection_summary)?feed.collection_summary:null;collectionHistory=Array.isArray(feed.collection_history)?feed.collection_history.filter(validHistorySnapshot).slice(-30):[];collectionRunAt=feed.generated_at;collectionCached=false;migrateSavedIds();syncSavedSnapshots();
   const automatic=sourceStatuses.filter(s=>s.mode==='automatic'),attention=automatic.filter(s=>sourceHealth(s).attention);
   const overdue=hoursSince(feed.last_successful_collection)>48;
-  $('#feed-status').textContent=`${backendLabel}Collection metadata updated ${checkedLabel(feed.generated_at)}. ${overdue?'Collection updates are overdue. ':''}${attention.length?attention.length+' automatic sources need attention: '+attention.map(s=>s.name).join(', ')+'. ':''}Each card shows its own check date; verify details with the organizer.`;
+  $('#feed-status').textContent=`${backendLabel}${sanityMode?'Collection metadata updated':'Updated'} ${checkedLabel(feed.generated_at)}. ${overdue?'Collection updates are overdue. ':''}${attention.length?attention.length+' automatic sources need attention: '+attention.map(s=>s.name).join(', ')+'. ':''}Each card shows its own check date; verify details with the organizer.`;
   renderSources();render();feedInfo=feed;
   // Replace the last known-good cache only after validation and rendering succeed.
   try{localStorage.setItem(feedCacheKey,JSON.stringify(feed))}catch{}
