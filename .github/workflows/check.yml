@@ -6,6 +6,7 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -17,3 +18,15 @@ jobs:
       - run: node --check site/app.js
       - run: node tests/frontend.cjs
       - run: python scripts/validate_feed.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium firefox
+      - run: npm run test:browser
+      - name: Validate Sanity credentials and mutation plan (dry run)
+        if: github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'sanity-backend-experiment'
+        env:
+          SANITY_WRITE_TOKEN: ${{ secrets.SANITY_WRITE_TOKEN }}
+        run: python scripts/sync_sanity.py

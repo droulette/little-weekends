@@ -238,3 +238,44 @@ Discover excludes past dates even when the weekend-only filter is unchecked.
   rejected and shown as a load failure instead of crashing the page.
 
 IKEA activity renames preserve saved IDs when the official event UUID and exact date/start session are unchanged and match uniquely. Changed dates, times, event UUIDs, non-marketing query parameters, and ambiguous matches are not inferred across renamed URLs.
+
+
+## Optional Sanity learning sandbox
+
+The production site still defaults to JSON. After this experiment is merged and
+deployed, append `?backend=sanity` to the usual site URL to try Sanity. No user
+authentication or secret is required in the browser. The existing JSON remains
+the source of collection history, guides, source health and active membership.
+
+- Project: `pf2hwciu`, dataset: `production` (public published event content).
+- Studio: https://little-weekends-pf2hwciu.sanity.studio/
+- Set a dedicated Sanity Editor (write) API token in the GitHub repository
+  Actions secret named `SANITY_WRITE_TOKEN`. Never commit the token, put it in
+  frontend code, or paste it into chat. Do not upgrade the project plan just to
+  run this experiment.
+- The existing workflow skips sync if the secret is absent. When present, it
+  validates the JSON and mirrors it after the normal collection commit.
+- Each event keeps its original ID. The sync uses targeted revision-guarded
+  patches to collector-owned fields, including those in existing drafts, not
+  document replacement. Edit the `overrides` object in Studio and publish for
+  lasting editorial corrections; edits directly to collected fields may be
+  overwritten. Set Overrides > Hidden to true and publish to hide a listing
+  in Sanity mode. A removed event remains in Sanity as history, but the active
+  manifest excludes it. Sanity-only events are not yet included in the site.
+- A single transaction updates events and the active membership manifest.
+  The browser accepts Sanity only when its timestamp and full active ID set
+  match the current JSON snapshot. Missing, stale, incomplete, invalid, or
+  unreachable Sanity data triggers JSON fallback. JSON deployment continues if
+  Sanity sync fails; the workflow reports the failure after deployment.
+- A concurrent edit may cause the guarded transaction to fail; retry from the
+  latest collection. Drafts opened concurrently can still contain older source
+  values until the next sync. Use overrides for edits.
+- The token must have read and write access to the project. The script defaults
+  to a server-validated dry run; with the token in your local environment,
+  `python scripts/sync_sanity.py` previews the mutation count without writes.
+  `--apply` performs real mutations. The sandbox is bounded to 500 mutations
+  and 3 MB per transaction; it is not designed for large backfills.
+
+No browser-side private user plans are sent to Sanity. Removed events are
+retained for learning; periodically review storage usage before building a
+larger archive. The original JSON and normal site URL are the rollback path.
