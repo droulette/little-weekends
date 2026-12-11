@@ -422,37 +422,6 @@
     "checked_at": "2026-12-05T16:14:44.904817+00:00"
   },
   {
-    "id": "montclair-holiday-stroll-2026",
-    "title": "Montclair Village Holiday Stroll",
-    "date": "2026-12-10",
-    "start": "16:30",
-    "end": "20:00",
-    "city": "Oakland",
-    "venue": "Montclair Village · Mountain Boulevard & Medau Place",
-    "price": "Free",
-    "min": null,
-    "max": null,
-    "cat": "Celebrations",
-    "icon": "🎉",
-    "color": "#f0e3ca",
-    "source": "Montclair Village Association · organizer and Alameda Kids",
-    "source_id": "curated",
-    "status": "Organizer and local calendar",
-    "url": "https://www.montclairvillage.com/holiday-stroll",
-    "desc": "Free admission and entertainment December 10, 4:30–8pm, with crafts, button-making, lawn games, caroling and live performances. Professional Santa photos cost $35; food and shopping cost extra. Organizer and Alameda Kids agree on the 4:30pm start. Numeric age bounds and registration availability are not published. Turn off weekend-only to see this Thursday district festival.",
-    "evidence_urls": [
-      "https://www.montclairvillage.com/holiday-stroll",
-      "https://www.alamedakids.org/oakland-montclair-village-holiday-stroll",
-      "https://www.visitoakland.com/event/montclair-village-holiday-stroll/36173/",
-      "https://sf.funcheap.com/free-montclair-village-holiday-stroll-caroling-crafts-40-local-shops-oakland/"
-    ],
-    "also_listed_at": [
-      "https://www.alamedakids.org/oakland-montclair-village-holiday-stroll"
-    ],
-    "price_basis": "Organizer explicitly states free admission and entertainment; Alameda Kids independently lists Free for the dated local family event. Paid Santa photos are separate.",
-    "checked_at": "2026-12-06T16:41:47.425534+00:00"
-  },
-  {
     "id": "omca-first-sunday-2027-01-03",
     "title": "OMCA Free First Sunday",
     "date": "2027-01-03",
@@ -561,7 +530,7 @@
     "status": "Organizer and local calendar",
     "url": "https://rialtocinemas.com/coming-soon-cer/free-family-matinees-cer/",
     "desc": "Free family screening of The Polar Express, rated G. Organizer lists free box-office tickets from December 11; remaining seats are unknown. End time is not published by the organizer. Food and drinks cost extra. No numeric age bounds are published.",
-    "checked_at": "2026-12-06T16:41:47.425534+00:00",
+    "checked_at": "2026-12-11T16:35:47.708567+00:00",
     "price_basis": "Cerrito organizer schedule explicitly lists FREE tickets at the box office for this dated family matinee; 510 Families independently lists the local free screening.",
     "evidence_urls": [
       "https://rialtocinemas.com/coming-soon-cer/free-family-matinees-cer/",
@@ -590,44 +559,11 @@
     "status": "Organizer and local calendar",
     "url": "https://rialtocinemas.com/coming-soon-cer/free-family-matinees-cer/",
     "desc": "Free family screening of Elf, rated PG. Organizer lists free box-office tickets from December 18; remaining seats are unknown. End time is not published by the organizer. Food and drinks cost extra. No numeric age bounds are published.",
-    "checked_at": "2026-12-06T16:41:47.425534+00:00",
+    "checked_at": "2026-12-11T16:35:47.708567+00:00",
     "price_basis": "Cerrito organizer schedule explicitly lists FREE tickets at the box office for this dated family matinee; 510 Families independently lists the local free screening.",
     "evidence_urls": [
       "https://rialtocinemas.com/coming-soon-cer/free-family-matinees-cer/",
       "https://www.510families.com/calendar/categories/albany-el-cerrito/"
-    ],
-    "also_listed_at": [
-      "https://www.510families.com/calendar/categories/albany-el-cerrito/"
-    ]
-  },
-  {
-    "id": "san-leandro-cookies-cops-2026",
-    "title": "Holiday Cookies with the Cops",
-    "date": "2026-12-10",
-    "start": "17:30",
-    "end": "20:30",
-    "city": "San Leandro",
-    "venue": "San Leandro Police Department · 901 E. 14th Street",
-    "price": "Free",
-    "min": null,
-    "max": null,
-    "cat": "Art & crafts",
-    "icon": "🎨",
-    "color": "#f0e3ca",
-    "source": "San Leandro Police Department · organizer and San Leandro Recycles",
-    "source_id": "curated",
-    "status": "Organizer and local calendar",
-    "url": "https://us.nextdoor.com/agency-post/ca/san-leandro/san-leandro-police-department/save-the-date-518463215/",
-    "desc": "Free community family evening with cookie decorating, holiday crafts, Santa photos, hot chocolate and treats. The police department confirms December 10, 5:30–8:30pm. A local calendar also lists a toy drive; no admission donation requirement is stated. Numeric age bounds and registration availability are not published. Turn off weekend-only to see this Thursday event.",
-    "checked_at": "2026-12-07T16:36:04.914888+00:00",
-    "price_basis": "The police department’s public agency post explicitly says the event is FREE and open to the community; San Leandro Recycles independently confirms this dated family event and activities.",
-    "evidence_urls": [
-      "https://us.nextdoor.com/agency-post/ca/san-leandro/san-leandro-police-department/save-the-date-518463215/",
-      "https://www.sanleandro.org/Calendar.aspx?EID=7781",
-      "https://sanleandrorecycles.com/events/"
-    ],
-    "also_listed_at": [
-      "https://www.sanleandro.org/Calendar.aspx?EID=7781"
     ]
   },
   {
