@@ -155,3 +155,33 @@ test('phone layout fits and main controls can be used',async ({page},testInfo)=>
   const sourcesDimensions=await page.evaluate(()=>({screen:document.documentElement.clientWidth,content:document.documentElement.scrollWidth}));
   expect(sourcesDimensions.content).toBeLessThanOrEqual(sourcesDimensions.screen);
 });
+
+test('Sanity mode uses published overrides and retains JSON metadata',async ({page})=>{
+ const ids=fixture.events.map(e=>e.id);
+ const rows=fixture.events.map(e=>({...e,_id:e.id,overrides:{title:'Sanity corrected title'}}));
+ await page.route('https://pf2hwciu.apicdn.sanity.io/**',route=>route.fulfill({
+  json:{result:{sync:{generatedAt:fixture.generated_at,eventIds:ids,eventCount:ids.length},events:rows}},
+  headers:{'access-control-allow-origin':'*'}
+ }));
+ await page.goto('/?backend=sanity',{waitUntil:'domcontentloaded'});
+ await expect(page.locator('#cards')).toContainText('Sanity corrected title');
+ await expect(page.locator('#feed-status')).toContainText('Sanity experimental events');
+ await page.getByRole('button',{name:'Sources',exact:true}).click();
+ await expect(page.locator('#sources-view')).toContainText('Example source');
+});
+
+test('Sanity mode falls back to current JSON if snapshot is stale or unavailable',async ({page})=>{
+ const ids=fixture.events.map(e=>e.id);
+ await page.route('https://pf2hwciu.apicdn.sanity.io/**',route=>route.fulfill({
+  json:{result:{sync:{generatedAt:'2026-11-03T20:00:00Z',eventIds:ids,eventCount:ids.length},events:fixture.events.map(e=>({...e,_id:e.id,overrides:{title:'Old Sanity title'}}))}},
+  headers:{'access-control-allow-origin':'*'}
+ }));
+ await page.goto('/?backend=sanity',{waitUntil:'domcontentloaded'});
+ await expect(page.locator('#cards')).toContainText('Family craft day');
+ await expect(page.locator('#cards')).not.toContainText('Old Sanity title');
+ await expect(page.locator('#feed-status')).toContainText('showing JSON fallback');
+ await page.route('https://pf2hwciu.apicdn.sanity.io/**',route=>route.abort());
+ await page.reload({waitUntil:'domcontentloaded'});
+ await expect(page.locator('#feed-status')).toContainText('showing JSON fallback');
+ await expect(page.locator('#cards')).toContainText('Family craft day');
+});
