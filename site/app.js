@@ -424,23 +424,59 @@ function validFeed(feed){
  if(feed.sources.some(s=>!s||typeof s.id!=='string'||!s.id||typeof s.name!=='string'||!s.name||safeUrl(s.url)==='#'||!['automatic','manual'].includes(s.mode)||!['ok','error','not_run','manual'].includes(s.state)))return false;
  return new Set(feed.sources.map(s=>s.id)).size===feed.sources.length;
 }
+
+// Experimental backend: no tokens in browser code.
+const sanityMode=new URLSearchParams(location.search).get('backend')==='sanity';
+const feedCacheKey=sanityMode?'lw-sanity-feed-cache':'lw-feed-cache';
+const sanityQuery="*[_type == \"event\"] | order(date asc, _id asc){id,title,date,start,end,city,venue,price,min,max,cat,icon,color,source,source_id,status,url,desc,cancelled,listings[]{source_id,source,url,checked_at},checked_at,stale,alternate_ids,evidence_urls,also_listed_at,price_basis,endDate,ongoing,hoursLabel,overrides}";
+function adaptSanityEvents(rows){
+ if(!Array.isArray(rows)||!rows.length)throw Error('Empty Sanity feed');
+ const seen=new Set();
+ return rows.map(row=>{
+  if(!row||typeof row.id!=='string'||seen.has(row.id))throw Error('Invalid Sanity event identity');
+  seen.add(row.id);
+  const {overrides,...event}=row;
+  const o=overrides||{};
+  for(const k of ['title','date','start','end','city','venue','price','min','max','cat','desc','status'])if(o[k]!=null)event[k]=o[k];
+  for(const k of ['alternate_ids','listings','evidence_urls','also_listed_at','endDate','ongoing','hoursLabel','price_basis'])if(event[k]==null)delete event[k];
+  event.end??=null;event.min??=null;event.max??=null;
+  if(!validFeedEvent(event))throw Error('Invalid Sanity event');
+  return {event,hidden:o.hidden===true};
+ }).filter(x=>!x.hidden).map(x=>x.event);
+}
+async function fetchSanityEvents(){
+ const url='https://pf2hwciu.apicdn.sanity.io/v2026-12-10/data/query/production?perspective=published&query='+encodeURIComponent(sanityQuery);
+ const response=await fetch(url,{credentials:'omit',signal:AbortSignal.timeout(8000)});
+ if(!response.ok)throw Error('Sanity unavailable');
+ return adaptSanityEvents((await response.json()).result);
+}
+
 async function loadFeed(){
  $('#feed-status').textContent='Loading the latest event collection…';
  $('#reload-feed').disabled=true;
  try{
   const response=await fetch('./data/events.json',{cache:'no-store'});
   if(!response.ok)throw Error('Feed unavailable');
-  const feed=await response.json();if(!validFeed(feed))throw Error('Invalid feed');
+  let feed=await response.json();if(!validFeed(feed))throw Error('Invalid feed');
+  let backendLabel='JSON collection. ';
+  if(sanityMode){
+   try{
+    const events=await fetchSanityEvents();
+    const candidate={...feed,events};
+    if(!validFeed(candidate))throw Error('Invalid merged feed');
+    feed=candidate;backendLabel='Sanity experimental events; source health and history refer to JSON. ';
+   }catch{backendLabel='Sanity unavailable or invalid; showing JSON fallback. '}
+  }
   seed=feed.events.filter(e=>allowedLibrary(e)&&allowedSource(e));sourceStatuses=feed.sources.filter(s=>s.id!=='bn');guides=feed.guides||[];collectionSummary=validSummary(feed.collection_summary)?feed.collection_summary:null;collectionHistory=Array.isArray(feed.collection_history)?feed.collection_history.filter(validHistorySnapshot).slice(-30):[];collectionRunAt=feed.generated_at;collectionCached=false;migrateSavedIds();syncSavedSnapshots();
   const automatic=sourceStatuses.filter(s=>s.mode==='automatic'),attention=automatic.filter(s=>sourceHealth(s).attention);
   const overdue=hoursSince(feed.last_successful_collection)>48;
-  $('#feed-status').textContent=`Updated ${checkedLabel(feed.generated_at)}. ${overdue?'Collection updates are overdue. ':''}${attention.length?attention.length+' automatic sources need attention: '+attention.map(s=>s.name).join(', ')+'. ':''}Each card shows its own check date; verify details with the organizer.`;
+  $('#feed-status').textContent=`${backendLabel}Collection metadata updated ${checkedLabel(feed.generated_at)}. ${overdue?'Collection updates are overdue. ':''}${attention.length?attention.length+' automatic sources need attention: '+attention.map(s=>s.name).join(', ')+'. ':''}Each card shows its own check date; verify details with the organizer.`;
   renderSources();render();feedInfo=feed;
   // Replace the last known-good cache only after validation and rendering succeed.
-  try{localStorage.setItem('lw-feed-cache',JSON.stringify(feed))}catch{}
+  try{localStorage.setItem(feedCacheKey,JSON.stringify(feed))}catch{}
   rememberSeen();
  }catch{
-  const cached=read('lw-feed-cache',null),fallback=validFeed(cached)?cached:(validFeed(feedInfo)?feedInfo:null);
+  const cached=read(feedCacheKey,null),fallback=validFeed(cached)?cached:(validFeed(feedInfo)?feedInfo:null);
   if(fallback){seed=fallback.events.filter(e=>allowedLibrary(e)&&allowedSource(e));sourceStatuses=fallback.sources.filter(s=>s.id!=='bn');guides=fallback.guides||[];collectionSummary=validSummary(fallback.collection_summary)?fallback.collection_summary:null;collectionHistory=Array.isArray(fallback.collection_history)?fallback.collection_history.filter(validHistorySnapshot).slice(-30):[];collectionRunAt=fallback.generated_at;collectionCached=true;feedInfo=fallback;migrateSavedIds();syncSavedSnapshots();$('#feed-status').textContent='Showing the last collection saved on this browser. A new update could not be loaded; try again later.';renderSources();render();return}
   $('#feed-status').textContent='Could not load the event collection. Your saved data is still in this browser. Try refreshing the page. If you downloaded the project, serve the site folder with a local web server.';
   render();
