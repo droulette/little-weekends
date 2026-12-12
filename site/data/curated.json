@@ -419,7 +419,7 @@
       "https://www.510families.com/holiday-lights-oakland/"
     ],
     "price_basis": "Organizer explicitly states no charge; Bay Area Parent independently lists FREE admission in its November 20, 2026 guide.",
-    "checked_at": "2026-12-05T16:14:44.904817+00:00"
+    "checked_at": "2026-12-12T16:37:07.973394+00:00"
   },
   {
     "id": "omca-first-sunday-2027-01-03",
@@ -649,6 +649,35 @@
     "price_basis": "Exact Emeryville store page calls this a free Kids Workshop with free sign-up and provided materials. No adult admission charge is listed. Independent local corroboration remains pending.",
     "evidence_urls": [
       "https://www.homedepot.com/l/Emeryville/CA/Emeryville/94608/627"
+    ]
+  },
+  {
+    "id": "osh-berkeley-ornaments-2026-12-12",
+    "title": "Ornament Making Kids’ Craft",
+    "date": "2026-12-12",
+    "start": "10:00",
+    "end": "13:00",
+    "city": "Berkeley",
+    "venue": "Outdoor Supply Hardware · 1025 Ashby Avenue",
+    "price": "Free",
+    "min": null,
+    "max": null,
+    "cat": "Art & crafts",
+    "icon": "🎨",
+    "color": "#e6e9db",
+    "source": "Outdoor Supply Hardware · organizer and 510 Families",
+    "source_id": "curated",
+    "status": "Organizer and local calendar",
+    "url": "https://outdoorsupplyhardware.com/calendar",
+    "desc": "Free ornament-making activity with supplies provided. Children 12 and younger may participate with adult supervision. Organizer lists December 12, 10am–1pm at all stores; 510 Families explicitly confirms the Berkeley store at 1025 Ashby Avenue. Minimum age and registration availability are not published.",
+    "checked_at": "2026-12-12T16:37:07.973394+00:00",
+    "price_basis": "Organizer explicitly lists FREE Kids’ Craft with supplies and adult supervision; independent dated Berkeley listing labels it Free, without an adult admission fee.",
+    "evidence_urls": [
+      "https://outdoorsupplyhardware.com/calendar",
+      "https://www.510families.com/calendar/ornament-making-kids-craft/"
+    ],
+    "also_listed_at": [
+      "https://www.510families.com/calendar/ornament-making-kids-craft/"
     ]
   }
 ]
