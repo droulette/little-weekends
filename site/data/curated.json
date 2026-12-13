@@ -22,27 +22,6 @@
     "checked_at": "2026-11-03T20:00:00Z"
   },
   {
-    "id": "michaels-wood",
-    "title": "Kids Club: Painted wood ornaments",
-    "date": "2026-12-12",
-    "start": "10:00",
-    "end": "12:00",
-    "city": "Emeryville",
-    "venue": "Michaels · East Bay Bridge · 3991 Hollis St (confirm store)",
-    "price": "Confirm cost",
-    "min": 4,
-    "max": 99,
-    "cat": "Art & crafts",
-    "icon": "🎨",
-    "color": "#f1dfdf",
-    "source": "Michaels national schedule",
-    "status": "Confirm local participation",
-    "url": "https://www.michaelspressroom.com/news/detail/5107/michaels-and-hallmark-bring-the-screen-free-spirit-of",
-    "desc": "National event date and time; East Bay Bridge participation and local hours are not yet confirmed. Call (510) 658-4830 before going. Kids Club is intended for ages 4+.",
-    "source_id": "curated",
-    "checked_at": "2026-11-03T20:00:00Z"
-  },
-  {
     "id": "michaels-cookies",
     "title": "Kids Club: Cookie decorating",
     "date": "2026-12-19",
@@ -62,62 +41,6 @@
     "desc": "National event date and time; East Bay Bridge participation and local hours are not yet confirmed. Call (510) 658-4830 before going. Kids Club is intended for ages 4+.",
     "source_id": "curated",
     "checked_at": "2026-11-03T20:00:00Z"
-  },
-  {
-    "id": "fourth-street-craft-party-2026",
-    "title": "Winter Holiday Fest & Craft Party",
-    "date": "2026-12-12",
-    "start": "13:00",
-    "end": "16:00",
-    "city": "Berkeley",
-    "venue": "Fourth Street at Delaware Street",
-    "price": "Free",
-    "min": null,
-    "max": null,
-    "cat": "Art & crafts",
-    "icon": "🎨",
-    "color": "#e6e9db",
-    "source": "Fourth Street · organizer and 510 Families",
-    "source_id": "curated",
-    "status": "Organizer and local calendar",
-    "url": "https://www.fourthstreet.com/eventslisting/2026/12/12/holiday-crafting-like-never-before-2026/",
-    "desc": "Free family craft festival on December 12, 1–4pm, outdoors at Fourth and Delaware. Activities include wreaths, collage pendants, glitter pine cones, snowflakes, live music and costumed-character visits. Charm pressing is limited to the first 150 people. The online food-bank fundraiser is separate from free event admission. No numeric age limits or registration availability are published.",
-    "evidence_urls": [
-      "https://www.fourthstreet.com/eventslisting/2026/12/12/holiday-crafting-like-never-before-2026/",
-      "https://www.510families.com/a-parents-guide-to-berkeleys-fourth-street/",
-      "https://www.visitberkeley.com/blog/fourth-street-berkeley-christmas-lights/",
-      "https://www.510families.com/calendar/winter-holiday-fest-craft-party/"
-    ],
-    "price_basis": "Organizer explicitly states that the annual family event is free.",
-    "checked_at": "2026-12-09T16:16:38.402804+00:00",
-    "also_listed_at": [
-      "https://www.510families.com/calendar/winter-holiday-fest-craft-party/"
-    ]
-  },
-  {
-    "id": "jls-santa-2026-12-12",
-    "title": "Selfies with Santa",
-    "date": "2026-12-12",
-    "start": "12:00",
-    "end": "16:00",
-    "city": "Oakland",
-    "venue": "Jack London Square · next door to Reem’s",
-    "price": "Free",
-    "min": null,
-    "max": null,
-    "cat": "Stories & play",
-    "icon": "🧸",
-    "color": "#dce8dd",
-    "source": "Jack London Square · organizer",
-    "source_id": "curated",
-    "status": "No pre-registration required",
-    "url": "https://jacklondonsquare.com/events/jack-london-sq-selfies-with-santa-2/",
-    "desc": "Free public Santa visits and photos using your own phone or camera. Published sessions run noon–4pm December 12, 13, 19 and 20. No pre-registration required. Well-behaved leashed dogs are welcome. No numeric age limits are published.",
-    "checked_at": "2026-11-08T16:43:29.308750+00:00",
-    "evidence_urls": [
-      "https://www.510families.com/calendar/selfies-with-santa-2-2025-12-06/"
-    ],
-    "price_basis": "Organizer and 510 Families explicitly state free of charge and open to the public."
   },
   {
     "id": "jls-santa-2026-12-13",
@@ -193,33 +116,6 @@
       "https://www.510families.com/calendar/selfies-with-santa-2-2025-12-06/"
     ],
     "price_basis": "Organizer and 510 Families explicitly state free of charge and open to the public."
-  },
-  {
-    "id": "santa-solano-2026-12-12",
-    "title": "Santa on Solano",
-    "date": "2026-12-12",
-    "start": "12:00",
-    "end": "15:00",
-    "city": "Berkeley",
-    "venue": "District Homes · 1758 Solano Avenue",
-    "price": "Free",
-    "min": null,
-    "max": null,
-    "cat": "Stories & play",
-    "icon": "🎅",
-    "color": "#dce8dd",
-    "source": "Solano Avenue Association · organizer",
-    "source_id": "curated",
-    "status": "Organizer and local calendar",
-    "url": "https://www.solanoavenueassn.org/events/winter-season/",
-    "desc": "Free Santa photos with your own camera. Rain or shine. No numeric age bounds or registration availability are published.",
-    "checked_at": "2026-12-10T16:19:50.941576+00:00",
-    "evidence_urls": [
-      "https://www.solanoavenueassn.org/events/winter-season/",
-      "https://www.510families.com/where-to-see-santa-in-the-east-bay/",
-      "https://www.510families.com/calendar/santa-on-solano-ave-3/"
-    ],
-    "price_basis": "Organizer explicitly describes free photos; 510 Families independently confirms the six 2026 dates and address."
   },
   {
     "id": "santa-solano-2026-12-13",
@@ -301,66 +197,6 @@
       "https://www.510families.com/calendar/santa-on-solano-ave-3/"
     ],
     "price_basis": "Organizer explicitly describes free photos; 510 Families independently confirms the six 2026 dates and address."
-  },
-  {
-    "id": "laurel-santa-stroll-2026",
-    "title": "Laurel Santa Stroll",
-    "date": "2026-12-12",
-    "start": "12:00",
-    "end": "16:00",
-    "city": "Oakland",
-    "venue": "Laurel District · start at Faultline Galley, 3908 MacArthur Boulevard",
-    "price": "Free",
-    "min": null,
-    "max": null,
-    "cat": "Art & crafts",
-    "icon": "🎨",
-    "color": "#e6e9db",
-    "source": "Laurel District Association · organizer and 510 Families",
-    "source_id": "curated",
-    "status": "Organizer and local calendar",
-    "url": "https://www.laureldistrictassociation.org/santa-stroll",
-    "desc": "Free family Santa photos, music and ornament crafts on December 12. Begin at Faultline Galley, 3908 MacArthur, noon–1:30pm; stroll the boulevard 1:30–2:30pm; crafts and Santa photos at Dear John, 3807 MacArthur, 2:30–4pm. The organizer and updated 510 Families listing agree on noon–4pm; an older 510 entry starts at 1pm. Food and shopping cost extra. No numeric age bounds or registration availability are published.",
-    "checked_at": "2026-12-10T16:19:50.941576+00:00",
-    "evidence_urls": [
-      "https://www.laureldistrictassociation.org/santa-stroll",
-      "https://sf.funcheap.com/2026-free-laurel-santa-stroll-carolers-crafts-oakland/",
-      "https://www.510families.com/calendar/laurel-district-santa-stroll/",
-      "https://www.510families.com/calendar/laurel-district-santa-stroll-2/"
-    ],
-    "price_basis": "Organizer explicitly says free for all families; Funcheap independently lists Free admission.",
-    "also_listed_at": [
-      "https://www.510families.com/calendar/laurel-district-santa-stroll-2/"
-    ]
-  },
-  {
-    "id": "3crosses-story-crafts-2026-12-12",
-    "title": "Christmas Village: storytime & crafts",
-    "date": "2026-12-12",
-    "start": "17:00",
-    "end": "19:30",
-    "city": "Castro Valley",
-    "venue": "3Crosses Church · Neighborhood Coffee, 20600 John Drive",
-    "price": "Free",
-    "min": null,
-    "max": null,
-    "cat": "Art & crafts",
-    "icon": "🎨",
-    "color": "#e6e9db",
-    "source": "3Crosses Christmas Village · organizer and 510 Families",
-    "source_id": "curated",
-    "status": "Organizer and local calendar",
-    "url": "https://www.3crosseschristmasvillage.com/",
-    "desc": "Free family entry, Christmas stories and festive crafts inside Neighborhood Coffee. Two activity blocks: storytime 5–5:30pm followed by crafts 5:30–6pm; storytime 6:30–7pm followed by crafts 7–7:30pm, with a break between blocks. Skating, train rides, food and shopping cost extra. Numeric age bounds and registration availability are not published.",
-    "evidence_urls": [
-      "https://www.3crosseschristmasvillage.com/",
-      "https://www.3crosses.church/events/3cchristmasvillage",
-      "https://www.510families.com/christmas-3crosses-church/",
-      "https://www.510families.com/calendar/christmas-stories-and-crafts/",
-      "https://www.510families.com/calendar/christmas-stories-and-crafts-2/"
-    ],
-    "price_basis": "Church organizer confirms free family admission; 510 Families independently specifies free entry, storytime and the craft table.",
-    "checked_at": "2026-12-09T16:16:38.402804+00:00"
   },
   {
     "id": "3crosses-story-crafts-2026-12-19",
@@ -450,35 +286,6 @@
       "https://sf.funcheap.com/oakland-museum-of-californias-free-first-sundays-omca-63/"
     ],
     "price_basis": "Organizer explicitly offers free first-Sunday admission for all visitors, not just children. Funcheap independently confirms this date and 11am–5pm hours."
-  },
-  {
-    "id": "alameda-avenue-holiday-2026-12-12",
-    "title": "Alameda Avenue: Holiday Edition",
-    "date": "2026-12-12",
-    "start": "13:00",
-    "end": "17:00",
-    "city": "Alameda",
-    "venue": "Downtown Alameda · Alameda Avenue",
-    "price": "Free",
-    "min": null,
-    "max": null,
-    "cat": "Celebrations",
-    "icon": "🎉",
-    "color": "#f0e3ca",
-    "source": "Downtown Alameda · organizer and local family calendar",
-    "source_id": "curated",
-    "status": "Organizer and local calendar",
-    "url": "https://downtownalameda.com/events/holiday-activities/",
-    "desc": "Family holiday afternoon with music, games and a vendor market on Alameda Avenue, 1–5pm. The organizer lists December 12 and 19; a dated local family calendar confirms this session and free admission. Shopping and food cost extra. No dedicated craft workshop, numeric age bounds or registration availability are published.",
-    "checked_at": "2026-12-09T16:16:38.402804+00:00",
-    "evidence_urls": [
-      "https://downtownalameda.com/events/holiday-activities/",
-      "https://www.510families.com/calendar/alameda-avenue-holiday-edition/"
-    ],
-    "also_listed_at": [
-      "https://www.510families.com/calendar/alameda-avenue-holiday-edition/"
-    ],
-    "price_basis": "The dated local family calendar explicitly lists Free admission; the organizer confirms the family holiday program and session hours."
   },
   {
     "id": "alameda-avenue-holiday-2026-12-19",
@@ -575,36 +382,6 @@
     "status": "Organizer and local calendar",
     "checked_at": "2026-12-08T16:22:29.898872+00:00",
     "color": "#f0e3ca",
-    "id": "bafc-christmas-family-festival-2026",
-    "title": "Christmas Family Festival",
-    "date": "2026-12-12",
-    "start": "15:30",
-    "end": "18:00",
-    "venue": "Bay Area Family Church · 2305 Washington Avenue",
-    "cat": "Celebrations",
-    "icon": "🎉",
-    "source": "Bay Area Family Church · organizer and HappeningNext",
-    "url": "https://bafc.org/events/",
-    "desc": "Free family admission with gingerbread decorating, LEGO play, crafts, games, a bounce house and a reading corner. Organizer poster confirms December 12, 2026; local calendar lists 3:30–6pm. Santa photo session costs $10 per family according to that calendar. Organizer links a registration form; current availability and whether advance registration is required were not verified. Numeric age bounds are not published.",
-    "price_basis": "Current organizer poster explicitly lists Free Admission with family activities; local calendar independently confirms free admission and distinguishes paid Santa photos.",
-    "evidence_urls": [
-      "https://bafc.org/events/",
-      "https://bafc.org/mt-content/uploads/2026/11/bafc-facebook-halloween-and-christmas-2024cover-photo_6afeb39e25bac.jpeg",
-      "https://happeningnext.com/event/christmas-family-festival-eid3a0ecbw5av"
-    ],
-    "also_listed_at": [
-      "https://happeningnext.com/event/christmas-family-festival-eid3a0ecbw5av"
-    ]
-  },
-  {
-    "city": "San Leandro",
-    "price": "Free",
-    "min": null,
-    "max": null,
-    "source_id": "curated",
-    "status": "Organizer and local calendar",
-    "checked_at": "2026-12-08T16:22:29.898872+00:00",
-    "color": "#f0e3ca",
     "id": "creekside-christmas-craft-party-2026",
     "title": "Kids’ Christmas Craft Party",
     "date": "2026-12-19",
@@ -652,32 +429,34 @@
     ]
   },
   {
-    "id": "osh-berkeley-ornaments-2026-12-12",
-    "title": "Ornament Making Kids’ Craft",
-    "date": "2026-12-12",
-    "start": "10:00",
-    "end": "13:00",
-    "city": "Berkeley",
-    "venue": "Outdoor Supply Hardware · 1025 Ashby Avenue",
+    "id": "san-leandro-mlk-celebration-2027-01-16",
+    "title": "Dr. Martin Luther King, Jr. Celebration",
+    "date": "2027-01-16",
+    "start": "10:30",
+    "end": "12:00",
+    "city": "San Leandro",
+    "venue": "Marina Community Center · 15301 Wicks Boulevard",
     "price": "Free",
     "min": null,
     "max": null,
-    "cat": "Art & crafts",
-    "icon": "🎨",
+    "cat": "Celebrations",
+    "icon": "🎉",
     "color": "#e6e9db",
-    "source": "Outdoor Supply Hardware · organizer and 510 Families",
+    "source": "City of San Leandro · organizer and 510 Families",
     "source_id": "curated",
     "status": "Organizer and local calendar",
-    "url": "https://outdoorsupplyhardware.com/calendar",
-    "desc": "Free ornament-making activity with supplies provided. Children 12 and younger may participate with adult supervision. Organizer lists December 12, 10am–1pm at all stores; 510 Families explicitly confirms the Berkeley store at 1025 Ashby Avenue. Minimum age and registration availability are not published.",
-    "checked_at": "2026-12-12T16:37:07.973394+00:00",
-    "price_basis": "Organizer explicitly lists FREE Kids’ Craft with supplies and adult supervision; independent dated Berkeley listing labels it Free, without an adult admission fee.",
+    "url": "https://www.sanleandro.org/Calendar.aspx?EID=8215",
+    "desc": "Free community celebration with live entertainment, crafts and youth performances honoring Dr. King. Open to all. Grades 3–12 apply to student Oratorical Festival and Poetry Slam participants, not admission. No numeric admission age limits or general admission registration availability are published.",
     "evidence_urls": [
-      "https://outdoorsupplyhardware.com/calendar",
-      "https://www.510families.com/calendar/ornament-making-kids-craft/"
+      "https://www.sanleandro.org/Calendar.aspx?EID=8215",
+      "https://www.sanleandro.org/979/MLK-Celebration",
+      "https://www.510families.com/calendar/dr-martin-luther-king-jr-celebration-2/",
+      "https://sanleandrodaily.com/events/dr-martin-luther-king-jr-celebration-free-2027-01-16"
     ],
     "also_listed_at": [
-      "https://www.510families.com/calendar/ornament-making-kids-craft/"
-    ]
+      "https://www.510families.com/calendar/dr-martin-luther-king-jr-celebration-2/"
+    ],
+    "price_basis": "City event explicitly states FREE and free and open to all; independent local listings agree.",
+    "checked_at": "2026-12-13T16:46:11.224061+00:00"
   }
 ]
