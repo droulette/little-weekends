@@ -503,5 +503,36 @@
       "https://sf.funcheap.com/oakland-chinatown-35th-lunar-year-bazaar/"
     ],
     "price_basis": "Organizer explicitly says Free to attend; Funcheap independently lists FREE admission."
+  },
+  {
+    "id": "ebparks-lovely-ladybugs-2027-01-09",
+    "title": "Lovely Ladybugs",
+    "date": "2027-01-09",
+    "start": "10:00",
+    "end": "12:00",
+    "city": "Oakland",
+    "venue": "Reinhardt Redwood Regional Park · Canyon Meadow Staging Area",
+    "price": "Free",
+    "min": null,
+    "max": null,
+    "cat": "Stories & play",
+    "icon": "🐞",
+    "color": "#dce8dd",
+    "source": "East Bay Regional Park District · organizer and gokidbay",
+    "source_id": "curated",
+    "status": "Organizer and local calendar",
+    "url": "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61434?from_original_cui=true&locale=en-US&onlineSiteId=0",
+    "desc": "Free all-ages naturalist walk to look for overwintering ladybugs. Drop in at Canyon Meadow Staging Area; no registration required. About three mostly flat miles round trip, roughly 100 feet of elevation gain: consider the distance for younger walkers. Rain or shine; no dogs. Organizer program #61427. This is the January 9 walk, separate from December 19.",
+    "checked_at": "2026-12-17T16:07:23.990572+00:00",
+    "evidence_urls": [
+      "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61434?from_original_cui=true&locale=en-US&onlineSiteId=0",
+      "https://gokidbay.com/events/4a3fb0e9-eeed-4f25-a9ad-6556ee6ee33e/lovely-ladybugs",
+      "https://www.ebparks.org/sites/default/files/RIN-Jan-Feb-2027.pdf#page=10",
+      "https://www.ebparks.org/parks/reinhardt-redwood"
+    ],
+    "also_listed_at": [
+      "https://gokidbay.com/events/4a3fb0e9-eeed-4f25-a9ad-6556ee6ee33e/lovely-ladybugs"
+    ],
+    "price_basis": "Exact organizer activity lists Free and All ages; independent gokidbay lists Free. This is free family participation, not a children-only discount."
   }
 ]
