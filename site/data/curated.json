@@ -341,20 +341,24 @@
     "city": "Emeryville",
     "venue": "Home Depot Emeryville #627 · 3838 Hollis Avenue",
     "price": "Free",
-    "min": null,
-    "max": null,
+    "min": 5,
+    "max": 12,
     "cat": "Art & crafts",
     "icon": "🔨",
     "color": "#e6e9db",
-    "source": "Home Depot Emeryville #627 · official store page",
+    "source": "Home Depot Emeryville #627 · organizer and Sparqkids",
     "source_id": "curated",
-    "status": "Confirm local participation",
+    "status": "Organizer and local calendar",
     "url": "https://www.homedepot.com/l/Emeryville/CA/Emeryville/94608/627",
-    "desc": "The official Emeryville store page advertises January 2, 2027, 9am–noon, with free sign-up and materials for a wooden claw machine bank. Kept as an idea pending independent local corroboration; registration availability was not checked. Supplies are limited. Numeric age bounds are not published on the local listing.",
-    "checked_at": "2026-12-09T16:16:38.402804+00:00",
-    "price_basis": "Exact Emeryville store page calls this a free Kids Workshop with free sign-up and provided materials. No adult admission charge is listed. Independent local corroboration remains pending.",
+    "desc": "Build a wooden claw machine bank at Home Depot Emeryville, January 2, 9am–noon, while supplies last. Sparqkids lists ages 5–12 with a parent or guardian and corroborates the exact store, date and free workshop. Choose Emeryville when checking registration; availability has not been verified.",
+    "checked_at": "2026-12-18T16:21:40.175505+00:00",
+    "price_basis": "Exact Emeryville store page calls this a free Kids Workshop; independent Sparqkids lists the same free local session with parent or guardian accompaniment.",
     "evidence_urls": [
-      "https://www.homedepot.com/l/Emeryville/CA/Emeryville/94608/627"
+      "https://www.homedepot.com/l/Emeryville/CA/Emeryville/94608/627",
+      "https://sparqkids.co/event/6464739d-7838-42b3-90ff-c6754614fdca/"
+    ],
+    "also_listed_at": [
+      "https://sparqkids.co/event/6464739d-7838-42b3-90ff-c6754614fdca/"
     ]
   },
   {
