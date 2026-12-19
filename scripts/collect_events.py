@@ -177,6 +177,8 @@ def validate_event(e):
     if e['city'] not in CITIES:
         raise ValueError('Unsupported city')
     canonical(e['url'])
+    if e.get('organizer_url') and not opl_event_url(e['organizer_url']):
+        raise ValueError('Invalid organizer reference')
     if not isinstance(e.get('also_listed_at', []), list):
         raise ValueError('Invalid verified URL aliases')
     for url in e.get('also_listed_at', []):
@@ -499,13 +501,33 @@ def parse_alamedakids(html, source):
         lo,hi=ages(text)
         # Descriptions exclude bookkeeping, share controls, and repeated dates.
         description=text.split('Date:',1)[0]
-        rows.append(make_event(source,title,event_date+'T'+parse_clock(times[1]),event_date+'T'+parse_clock(times[2]),
-                               city,venue,urljoin(source['url'],link),description,status='Local family calendar',min_age=lo,max_age=hi))
+        event=make_event(source,title,event_date+'T'+parse_clock(times[1]),event_date+'T'+parse_clock(times[2]),
+                         city,venue,urljoin(source['url'],link),description,status='Local family calendar',min_age=lo,max_age=hi)
+        refs={opl_event_url(urljoin(source['url'],a['href'])) for a in content.select('a[href]')} - {None}
+        if len(refs)==1:
+            event['organizer_url']=refs.pop()
+        rows.append(event)
     return rows
 
 
 def load_json(path, fallback):
     return json.loads(path.read_text()) if path.exists() else fallback
+
+
+def opl_event_url(url):
+    """Accept only exact public OPL event references, never calendar/venue links."""
+    u=urlparse(str(url))
+    if (u.scheme=='https' and u.netloc=='oaklandlibrary.bibliocommons.com'
+            and re.fullmatch(r'/v2/events/[0-9a-f]{24}/?',u.path) and not u.query):
+        return canonical(url)
+    return None
+
+
+def session_urls(event):
+    urls=event_urls(event)
+    reference=opl_event_url(event.get('organizer_url'))
+    if reference:urls.add(reference)
+    return urls
 
 
 def event_urls(event):
@@ -517,7 +539,8 @@ def event_urls(event):
 def dedupe(events):
     """Combine exact matches, keeping provenance and every previously saved ID.
 
-    Different URLs require the same title, venue, city, date and start. Similar
+    Exact organizer references match only the same date and start. Otherwise,
+    different URLs require the same title, venue, city, date and start. Similar
     titles or a shared city alone are not enough to merge two family outings.
     """
     priority = {'ikea':0,'opl':0,'alamedakids':1,'curated':2,'510':3,'funcheap':4}
@@ -525,7 +548,7 @@ def dedupe(events):
         return re.sub(r'[^a-z0-9]', '', str(value).lower())
     def keys(e):
         session = (e['date'], e['start'])
-        result = {('url', url, *session) for url in event_urls(e)}
+        result = {('url', url, *session) for url in session_urls(e)}
         if normalized(e.get('venue', '')) and not urlparse(e['url']).query:
             result.add(('title', normalized(e['title']), normalized(e['venue']), e['city'], *session))
         return result
@@ -647,7 +670,7 @@ def merge_events(previous, curated, fresh, now, full_sources=()):
     reconciled = reconcile_previous_ids(previous, fresh)
     moved_ids = set(reconciled.values())
     live_opl_urls = {canonical(e['url']) for e in fresh if e['source_id'] in {'opl'}}
-    cancelled = {(canonical(e['url']),e['date']) for e in fresh if e.get('cancelled')}
+    cancelled = {(url,e['date'],e['start']) for e in fresh if e.get('cancelled') for url in session_urls(e)}
     by_id = {e['id']:dict(e) for e in previous if e.get('source_id') != 'curated'
              and e.get('source_id') not in full_sources
              and e['id'] not in moved_ids
@@ -673,7 +696,7 @@ def merge_events(previous, curated, fresh, now, full_sources=()):
         event = dict(event)
         if event['source_id'] != 'curated':
             event['id'] = identity.get((canonical(event['url']),event['date'],event['start']),event['id'])
-        if (canonical(event['url']),event['date']) in cancelled:
+        if any((url,event['date'],event['start']) in cancelled for url in session_urls(event)):
             continue
         if event['source_id']=='curated' and 'ikea' in full_sources and 'ikea.com/us/en/stores/events/ikea-emeryville-ca/' in event['url']:
             continue

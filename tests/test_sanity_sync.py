@@ -21,6 +21,14 @@ def manifest(ids, ts="2026-12-10T16:21:34Z"):
             "eventIds": ids, "eventCount": len(ids)}
 
 class SanitySyncTests(unittest.TestCase):
+    def test_organizer_reference_is_source_owned_without_touching_override(self):
+        reference='https://oaklandlibrary.bibliocommons.com/v2/events/6b17233c6c2ff6003a13647c'
+        e=dict(event(),organizer_url=reference)
+        ops=plan(feed([e]),[doc(event(),overrides={"title":"Manual"})],manifest([e['id']]))
+        self.assertEqual(ops[0]['patch']['set'],{'organizer_url':reference})
+        self.assertNotIn('overrides',ops[0]['patch'].get('unset',[]))
+        self.assertEqual(plan(feed([e]),[doc(e)],manifest([e['id']])),[])
+
     def test_new_event_and_manifest(self):
         ops = plan(feed([event()]), [], None)
         self.assertEqual(ops[0]["create"]["_id"], "event-1")

@@ -256,6 +256,62 @@ class CollectTests(unittest.TestCase):
         events=parse_alamedakids(html,{'id':'alamedakids','name':'Alameda Kids','url':'https://www.alamedakids.org/calendar'})
         self.assertEqual(len(events),1);self.assertEqual(events[0]['start'],'15:00')
 
+    def referenced_library_pair(self):
+        # Synthetic HTML with the same public-link structure as Alameda Kids.
+        url='https://oaklandlibrary.bibliocommons.com/v2/events/6b17233c6c2ff6003a13647c'
+        html=f"""<table class="views-table"><tr><td><span class="date-display-single" content="2026-12-31T00:00:00-08:00"></span></td><td><a aria-controls="event">Oakland - Noon Year's Eve</a><div class="collapse"><p>Family celebration.</p><p>Time: 11AM - 12:30PM</p><p>Cost: Free</p><p>Location: Temescal Branch, 5205 Telegraph Ave., Oakland</p><p>Link: <a href="{url}">More information</a></p><a href="/oakland-noon-years-eve-storytime-celebration">Click here for complete event details</a></div></td></tr></table>"""
+        source={'id':'alamedakids','name':'Alameda Kids','url':'https://www.alamedakids.org/calendar'}
+        calendar=parse_alamedakids(html,source)[0]
+        calendar.update(id='saved-calendar',checked_at=NOW.isoformat())
+        official=make_event(OPL,'Noon Year’s Eve Storytime Celebration','2026-12-31T11:00','2026-12-31T12:30',
+                            'Oakland','Temescal Branch · Meeting Room',url+'/', 'Free family craft')
+        official.update(id='organizer',checked_at=NOW.isoformat())
+        return official,calendar
+
+    def test_exact_organizer_reference_merges_and_preserves_history(self):
+        official,calendar=self.referenced_library_pair()
+        self.assertEqual(calendar['organizer_url'],official['url'].rstrip('/'))
+        result=merge_events([official,calendar],[],[official,calendar],NOW)
+        self.assertEqual(len(result),1)
+        self.assertEqual(result[0]['id'],'organizer')
+        self.assertIn('saved-calendar',result[0]['alternate_ids'])
+        self.assertEqual({x['source_id'] for x in result[0]['listings']},{'opl','alamedakids'})
+        again=merge_events(result,[],[official,calendar],NOW)
+        self.assertEqual(again[0]['id'],'organizer')
+        self.assertIn('saved-calendar',again[0]['alternate_ids'])
+        self.assertEqual(len(again),1)
+
+    def test_reference_requires_exact_session_and_event_url(self):
+        official,calendar=self.referenced_library_pair()
+        later=dict(calendar,start='13:00',end='14:00')
+        self.assertEqual(len(merge_events([],[],[official,later],NOW)),2)
+        other_day=dict(calendar,date='2027-01-01')
+        self.assertEqual(len(dedupe([official,other_day])),2)
+        without=dict(calendar);without.pop('organizer_url')
+        self.assertEqual(len(dedupe([official,without])),2)
+        invalid=dict(calendar,organizer_url=OPL['url'])
+        with self.assertRaises(ValueError):validate_event(invalid)
+
+    def test_reference_cancellation_removes_secondary_without_ghost(self):
+        official,calendar=self.referenced_library_pair()
+        cancelled=dict(official,cancelled=True)
+        for previous in ([official,calendar],dedupe([official,calendar])):
+            self.assertEqual(merge_events(previous,[],[cancelled,calendar],NOW),[])
+            self.assertEqual(merge_events(previous,[],[cancelled],NOW),[])
+        later=dict(calendar,start='13:00',end='14:00')
+        result=merge_events([],[],[cancelled,later],NOW)
+        self.assertEqual(len(result),1)
+        self.assertEqual(result[0]['start'],'13:00')
+
+    def test_missing_organizer_data_does_not_cancel_referenced_event(self):
+        official,calendar=self.referenced_library_pair()
+        for previous in ([official,calendar],dedupe([official,calendar])):
+            result=merge_events(previous,[],[],NOW)
+            self.assertEqual(len(result),1)
+            self.assertEqual(result[0]['id'],'organizer')
+            self.assertIn('saved-calendar',result[0]['alternate_ids'])
+        self.assertEqual(len(merge_events([],[],[calendar],NOW)),1)
+
     def test_library_pagination_preserves_branch_filter(self):
         url='https://oaklandlibrary.bibliocommons.com/v2/events?locations=TMA'
         self.assertEqual(library_page_url(url,1),url)

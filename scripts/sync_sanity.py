@@ -14,7 +14,7 @@ PROJECT = "pf2hwciu"
 DATASET = "production"
 BASE = f"https://{PROJECT}.api.sanity.io/v2026-12-10/data"
 MANIFEST = "little-weekends-collection-sync"
-FIELDS = frozenset("id title date start end city venue price min max cat icon color source source_id status url desc cancelled listings checked_at stale alternate_ids evidence_urls also_listed_at price_basis endDate ongoing hoursLabel".split())
+FIELDS = frozenset("id title date start end city venue price min max cat icon color source source_id status url desc cancelled listings checked_at stale alternate_ids evidence_urls also_listed_at organizer_url price_basis endDate ongoing hoursLabel".split())
 
 def stamp(value):
     result = datetime.fromisoformat(value.replace("Z", "+00:00"))
