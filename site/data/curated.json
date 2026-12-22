@@ -229,5 +229,35 @@
       "https://gokidbay.com/events/4a3fb0e9-eeed-4f25-a9ad-6556ee6ee33e/lovely-ladybugs"
     ],
     "price_basis": "Exact organizer activity lists Free and All ages; independent gokidbay lists Free. This is free family participation, not a children-only discount."
+  },
+  {
+    "id": "ebparks-good-night-farm-2027-01-03",
+    "title": "Good Night Farm",
+    "date": "2027-01-03",
+    "start": "15:30",
+    "end": "16:00",
+    "city": "Berkeley",
+    "venue": "Tilden Little Farm · meet at the pig pen",
+    "price": "Free",
+    "min": null,
+    "max": null,
+    "cat": "Stories & play",
+    "icon": "🐷",
+    "color": "#dce8dd",
+    "source": "East Bay Regional Park District · organizer and 510 Families",
+    "source_id": "curated",
+    "status": "Organizer and local calendar",
+    "url": "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61300?from_original_cui=true&locale=en-US&onlineSiteId=0",
+    "desc": "Help naturalist staff close Little Farm and meet the animals. Free all-ages drop-in; parent participation required. Meet at the pig pen. Animal food is provided by staff only: do not bring food. Activities vary with animal needs, weather and season. No registration required. Organizer program #61293. South Park Drive has its seasonal closure; use another access route.",
+    "checked_at": "2026-12-22T16:54:14Z",
+    "evidence_urls": [
+      "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61300?from_original_cui=true&locale=en-US&onlineSiteId=0",
+      "https://www.510families.com/calendar/goodnight-farm-7/",
+      "https://www.ebparks.org/parks/tilden-nature-area"
+    ],
+    "also_listed_at": [
+      "https://www.510families.com/calendar/goodnight-farm-7/"
+    ],
+    "price_basis": "Exact organizer activity displays Free, all ages and a drop-in program; 510 Families independently lists the January 3 session as free with parent participation."
   }
 ]
