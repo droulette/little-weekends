@@ -259,5 +259,35 @@
       "https://www.510families.com/calendar/goodnight-farm-7/"
     ],
     "price_basis": "Exact organizer activity displays Free, all ages and a drop-in program; 510 Families independently lists the January 3 session as free with parent participation."
+  },
+  {
+    "id": "ebparks-good-night-farm-2026-12-27",
+    "title": "Good Night Farm",
+    "date": "2026-12-27",
+    "start": "15:30",
+    "end": "16:00",
+    "city": "Berkeley",
+    "venue": "Tilden Little Farm · meet at the pig pen",
+    "price": "Free",
+    "min": null,
+    "max": null,
+    "cat": "Stories & play",
+    "icon": "🐷",
+    "color": "#dce8dd",
+    "source": "East Bay Regional Park District · organizer and 510 Families",
+    "source_id": "curated",
+    "status": "Organizer and local calendar",
+    "url": "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/60558?from_original_cui=true&onlineSiteId=0&locale=en-US",
+    "desc": "Help naturalist staff close Little Farm and meet the animals. Free all-ages drop-in; parent participation required. Meet at the pig pen. Animal food is provided by staff only: do not bring food. Activities vary with animal needs, weather and season. No registration required. Organizer program #60551. This is the December 27 session, separate from January 3.",
+    "checked_at": "2026-12-23T16:55:25Z",
+    "evidence_urls": [
+      "https://www.ebparks.org/calendar/day/20261227",
+      "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/60558?from_original_cui=true&onlineSiteId=0&locale=en-US",
+      "https://www.510families.com/calendar/goodnight-farm-6/"
+    ],
+    "also_listed_at": [
+      "https://www.510families.com/calendar/goodnight-farm-6/"
+    ],
+    "price_basis": "Exact organizer activity displays Free, all ages and a drop-in program; 510 Families independently lists the December 27 session as free with parent participation."
   }
 ]
