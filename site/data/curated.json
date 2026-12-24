@@ -289,5 +289,36 @@
       "https://www.510families.com/calendar/goodnight-farm-6/"
     ],
     "price_basis": "Exact organizer activity displays Free, all ages and a drop-in program; 510 Families independently lists the December 27 session as free with parent participation."
+  },
+  {
+    "id": "ebparks-good-night-farm-2026-12-26",
+    "title": "Good Night Farm",
+    "date": "2026-12-26",
+    "start": "15:30",
+    "end": "16:00",
+    "city": "Berkeley",
+    "venue": "Tilden Little Farm · meet at the pig pen",
+    "price": "Free",
+    "min": null,
+    "max": null,
+    "cat": "Stories & play",
+    "icon": "🐷",
+    "color": "#dce8dd",
+    "source": "East Bay Regional Park District · organizer and HohoKid",
+    "source_id": "curated",
+    "status": "Organizer and local calendar",
+    "url": "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/60557?from_original_cui=true&onlineSiteId=0&locale=en-US",
+    "desc": "Help naturalist staff close Little Farm and meet the animals. Free all-ages drop-in; parent participation required. Meet at the pig pen. Staff supply animal food: do not bring food. No registration required. Activities depend on animal needs, weather and season. Rain is forecast; check organizer and park alerts before travel. South Park Drive has its seasonal closure. Organizer program #60550. Separate from December 27 and January 3.",
+    "checked_at": "2026-12-24T16:31:50Z",
+    "evidence_urls": [
+      "https://www.ebparks.org/calendar/day/20261226",
+      "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/60557?from_original_cui=true&onlineSiteId=0&locale=en-US",
+      "https://hohokid.com/activity/a1138-good-night-farm",
+      "https://www.ebparks.org/alerts-closures/storm-alerts",
+      "https://www.ebparks.org/alerts-closures",
+      "https://www.ebparks.org/parks/tilden-nature-area"
+    ],
+    "also_listed_at": [],
+    "price_basis": "Exact organizer activity lists Free and All ages with parent participation; HohoKid independently lists December 26, 3:30–4pm, free, at Tilden Little Farm."
   }
 ]
