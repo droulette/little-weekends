@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T20:00:57.263823+00:00",
-  "last_successful_collection": "2026-12-24T20:00:57.263823+00:00",
+  "generated_at": "2026-12-25T16:27:04.031968+00:00",
+  "last_successful_collection": "2026-12-25T16:27:04.031968+00:00",
   "sources": [
     {
       "id": "ikea",
       "name": "IKEA Emeryville",
       "url": "https://www.ikea.com/us/en/stores/emeryville/",
       "mode": "automatic",
-      "last_success": "2026-12-24T20:00:57.263823+00:00",
-      "last_attempt": "2026-12-24T20:00:57.263823+00:00",
+      "last_success": "2026-12-25T16:27:04.031968+00:00",
+      "last_attempt": "2026-12-25T16:27:04.031968+00:00",
       "state": "ok",
-      "count": 1,
+      "count": 3,
       "note": "Official Emeryville store data; only free family activities."
     },
     {
@@ -19,8 +19,8 @@
       "name": "Temescal Branch Library",
       "url": "https://oaklandlibrary.bibliocommons.com/v2/events?locations=TMA",
       "mode": "automatic",
-      "last_success": "2026-12-24T20:00:57.263823+00:00",
-      "last_attempt": "2026-12-24T20:00:57.263823+00:00",
+      "last_success": "2026-12-25T16:27:04.031968+00:00",
+      "last_attempt": "2026-12-25T16:27:04.031968+00:00",
       "state": "ok",
       "count": 52,
       "note": "First 6 pages of the Temescal-filtered calendar; Temescal Branch only; children/family audiences."
@@ -31,10 +31,9 @@
       "url": "https://www.alamedakids.org/calendar",
       "mode": "automatic",
       "last_success": "2026-12-24T20:00:57.263823+00:00",
-      "last_attempt": "2026-12-24T20:00:57.263823+00:00",
-      "state": "ok",
-      "count": 13,
-      "note": "Free local family events, including festivals, workshops, and San Leandro / Castro Valley activities."
+      "last_attempt": "2026-12-25T16:27:04.031968+00:00",
+      "state": "error",
+      "note": "Could not refresh (ValueError); retained recent listings. Check the source directly."
     },
     {
       "id": "510",
@@ -42,8 +41,8 @@
       "url": "https://www.510families.com/feed/",
       "mode": "automatic",
       "kind": "articles",
-      "last_success": "2026-12-24T20:00:57.263823+00:00",
-      "last_attempt": "2026-12-24T20:00:57.263823+00:00",
+      "last_success": "2026-12-25T16:27:04.031968+00:00",
+      "last_attempt": "2026-12-25T16:27:04.031968+00:00",
       "state": "ok",
       "count": 2,
       "note": "Publisher RSS: recent weekend and budget articles, not a calendar feed. Article publication dates are not event dates; guides can include paid ideas."
@@ -53,8 +52,8 @@
       "name": "SF Funcheap · East Bay",
       "url": "https://sf.funcheap.com/region/east-bay/",
       "mode": "automatic",
-      "last_success": "2026-12-24T20:00:57.263823+00:00",
-      "last_attempt": "2026-12-24T20:00:57.263823+00:00",
+      "last_success": "2026-12-25T16:27:04.031968+00:00",
+      "last_attempt": "2026-12-25T16:27:04.031968+00:00",
       "state": "ok",
       "count": 0,
       "note": "Family-keyword candidates only; events without a structured local address are skipped."
@@ -237,7 +236,7 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6b17233c6c2ff6003a13647c/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         },
         {
           "source_id": "alamedakids",
@@ -246,7 +245,7 @@
           "checked_at": "2026-12-24T20:00:57.263823+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false
     },
     {
@@ -277,7 +276,7 @@
       "also_listed_at": [
         "https://sparqkids.co/event/6464739d-7838-42b3-90ff-c6754614fdca/"
       ],
-      "stale": false,
+      "stale": true,
       "alternate_ids": [],
       "listings": [
         {
@@ -313,12 +312,43 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a834c85be1482002987efe2/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
+    },
+    {
+      "id": "event-487a2d8c5535773762",
+      "title": "New Years Wishing Jar",
+      "date": "2027-01-02",
+      "start": "13:00",
+      "end": "14:00",
+      "city": "Emeryville",
+      "venue": "IKEA Emeryville · 4400 Shellmound St",
+      "price": "Free",
+      "min": 0,
+      "max": 99,
+      "cat": "Stories & play",
+      "icon": "🧸",
+      "color": "#dce8dd",
+      "source": "IKEA Emeryville",
+      "source_id": "ikea",
+      "status": "Registration required",
+      "url": "https://www.ikea.com/us/en/stores/events/ikea-emeryville-ca/new-years-wishing-jar--0fea4a55-fe5c-438f-b1d7-be6c01b7dbb3/",
+      "desc": "IKEA Family signup required. IKEA Family members are invited to join in on the Holiday fun and decorate their own personal wishing jar. Learn how to fold a wishing star and make as many wishes as your jar can hold! We will be hosting this event in the Swedish Restaurant, located on Level 2: Showroom, on 1/2/2027 from 1PM - 2PM, and on 1/8/2027 from 1PM - 2PM. *While supplies last. This event is for all ages.",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
+      "stale": false,
+      "alternate_ids": [],
+      "listings": [
+        {
+          "source_id": "ikea",
+          "source": "IKEA Emeryville",
+          "url": "https://www.ikea.com/us/en/stores/events/ikea-emeryville-ca/new-years-wishing-jar--0fea4a55-fe5c-438f-b1d7-be6c01b7dbb3/",
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
+        }
+      ]
     },
     {
       "id": "omca-first-sunday-2027-01-03",
@@ -425,12 +455,43 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206aef/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
+    },
+    {
+      "id": "event-513a06da1af384b2b8",
+      "title": "New Years Wishing Jar",
+      "date": "2027-01-08",
+      "start": "13:00",
+      "end": "14:00",
+      "city": "Emeryville",
+      "venue": "IKEA Emeryville · 4400 Shellmound St",
+      "price": "Free",
+      "min": 0,
+      "max": 99,
+      "cat": "Stories & play",
+      "icon": "🧸",
+      "color": "#dce8dd",
+      "source": "IKEA Emeryville",
+      "source_id": "ikea",
+      "status": "Registration required",
+      "url": "https://www.ikea.com/us/en/stores/events/ikea-emeryville-ca/new-years-wishing-jar--0fea4a55-fe5c-438f-b1d7-be6c01b7dbb3/",
+      "desc": "IKEA Family signup required. IKEA Family members are invited to join in on the Holiday fun and decorate their own personal wishing jar. Learn how to fold a wishing star and make as many wishes as your jar can hold! We will be hosting this event in the Swedish Restaurant, located on Level 2: Showroom, on 1/2/2027 from 1PM - 2PM, and on 1/8/2027 from 1PM - 2PM. *While supplies last. This event is for all ages.",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
+      "stale": false,
+      "alternate_ids": [],
+      "listings": [
+        {
+          "source_id": "ikea",
+          "source": "IKEA Emeryville",
+          "url": "https://www.ikea.com/us/en/stores/events/ikea-emeryville-ca/new-years-wishing-jar--0fea4a55-fe5c-438f-b1d7-be6c01b7dbb3/",
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
+        }
+      ]
     },
     {
       "id": "ebparks-lovely-ladybugs-2027-01-09",
@@ -498,10 +559,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a7247d4f4e5db3d00c67723/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -530,10 +591,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6b2329df4f94b82ff0529404/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -562,10 +623,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206af0/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -635,10 +696,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206af1/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -682,6 +743,43 @@
       ]
     },
     {
+      "id": "ebparks-tilden-fungus-fair-2027-01-23",
+      "title": "Tilden Fungus Fair",
+      "date": "2027-01-23",
+      "start": "10:00",
+      "end": "16:00",
+      "city": "Berkeley",
+      "venue": "Tilden Nature Area · Environmental Education Center",
+      "price": "Free",
+      "min": null,
+      "max": null,
+      "cat": "Celebrations",
+      "icon": "🍄",
+      "color": "#f0e3ca",
+      "source": "East Bay Regional Park District · organizer and Bay Area Mycological Society",
+      "source_id": "curated",
+      "status": "Organizer and local calendar",
+      "url": "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61056?from_original_cui=true&locale=en-US&onlineSiteId=0",
+      "desc": "Free all-ages family fair with mushroom specimens, expert speakers and artisans inside the Environmental Education Center. Drop in; no registration required. This is an exhibit and learning event. Organizer program #61049. Organizer hours are 10am–4pm; the independent calendar lists a later end.",
+      "checked_at": "2026-12-25T16:24:54Z",
+      "evidence_urls": [
+        "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61056?from_original_cui=true&locale=en-US&onlineSiteId=0",
+        "https://www.ebparks.org/tilden-fungus-fair",
+        "https://www.bayareamushrooms.org/calendar.html"
+      ],
+      "price_basis": "Exact organizer record describes the two-day fair as free and family friendly, with all ages welcome and no registration; independent BAMS calendar confirms both dates.",
+      "stale": false,
+      "alternate_ids": [],
+      "listings": [
+        {
+          "source_id": "curated",
+          "source": "East Bay Regional Park District · organizer and Bay Area Mycological Society",
+          "url": "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61056?from_original_cui=true&locale=en-US&onlineSiteId=0",
+          "checked_at": "2026-12-25T16:24:54Z"
+        }
+      ]
+    },
+    {
       "id": "oakland-chinatown-bazaar-2027-01-24",
       "title": "35th Annual Lunar New Year Bazaar",
       "date": "2027-01-24",
@@ -721,6 +819,43 @@
       ]
     },
     {
+      "id": "ebparks-tilden-fungus-fair-2027-01-24",
+      "title": "Tilden Fungus Fair",
+      "date": "2027-01-24",
+      "start": "10:00",
+      "end": "16:00",
+      "city": "Berkeley",
+      "venue": "Tilden Nature Area · Environmental Education Center",
+      "price": "Free",
+      "min": null,
+      "max": null,
+      "cat": "Celebrations",
+      "icon": "🍄",
+      "color": "#f0e3ca",
+      "source": "East Bay Regional Park District · organizer and Bay Area Mycological Society",
+      "source_id": "curated",
+      "status": "Organizer and local calendar",
+      "url": "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61057?from_original_cui=true&locale=en-US&onlineSiteId=0",
+      "desc": "Free all-ages family fair with mushroom specimens, expert speakers and artisans inside the Environmental Education Center. Drop in; no registration required. This is an exhibit and learning event. Organizer program #61050. Organizer hours are 10am–4pm; the independent calendar lists a later end.",
+      "checked_at": "2026-12-25T16:24:54Z",
+      "evidence_urls": [
+        "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61057?from_original_cui=true&locale=en-US&onlineSiteId=0",
+        "https://www.ebparks.org/tilden-fungus-fair",
+        "https://www.bayareamushrooms.org/calendar.html"
+      ],
+      "price_basis": "Exact organizer record describes the two-day fair as free and family friendly, with all ages welcome and no registration; independent BAMS calendar confirms both dates.",
+      "stale": false,
+      "alternate_ids": [],
+      "listings": [
+        {
+          "source_id": "curated",
+          "source": "East Bay Regional Park District · organizer and Bay Area Mycological Society",
+          "url": "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61057?from_original_cui=true&locale=en-US&onlineSiteId=0",
+          "checked_at": "2026-12-25T16:24:54Z"
+        }
+      ]
+    },
+    {
       "id": "event-ebd704ee5c3c574122",
       "title": "Family Storytime",
       "date": "2027-01-28",
@@ -745,10 +880,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206af2/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -777,10 +912,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206af3/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -809,10 +944,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a834c85be1482002987efe3/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -841,10 +976,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a7247d4f4e5db3d00c67724/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -873,10 +1008,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206af4/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -905,10 +1040,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206af5/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -937,10 +1072,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206af6/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -969,10 +1104,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206af7/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1001,10 +1136,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a834c85be1482002987efe4/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1033,10 +1168,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a7247d4f4e5db3d00c67725/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1065,10 +1200,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6b2329df4f94b82ff0529405/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1097,10 +1232,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206af8/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1129,10 +1264,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206af9/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1161,10 +1296,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206afa/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1193,10 +1328,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206afb/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1225,10 +1360,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a834c85be1482002987efe5/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1257,10 +1392,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206afc/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1289,10 +1424,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a7247d4f4e5db3d00c67726/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1321,10 +1456,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206afd/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1353,10 +1488,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206afe/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1385,10 +1520,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206aff/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1417,10 +1552,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206b00/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1449,10 +1584,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a7247d4f4e5db3d00c67727/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1481,10 +1616,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6b2329df4f94b82ff0529406/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1513,10 +1648,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206b01/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1545,10 +1680,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206b02/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1577,10 +1712,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206b03/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1609,10 +1744,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206b04/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1641,10 +1776,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206b05/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1673,10 +1808,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a7247d4f4e5db3d00c67728/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1705,10 +1840,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206b06/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1737,10 +1872,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206b07/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1769,10 +1904,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206b08/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1801,10 +1936,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206b09/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1833,10 +1968,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a7247d4f4e5db3d00c67729/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1865,10 +2000,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6b2329df4f94b82ff0529407/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1897,10 +2032,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206b0a/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1929,10 +2064,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206b0b/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1961,10 +2096,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206b0c/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -1993,10 +2128,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206b0d/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -2025,10 +2160,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206b0e/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -2057,10 +2192,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206b0f/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -2089,10 +2224,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6a724789e9de653600206b10/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -2121,10 +2256,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6b2329df4f94b82ff0529408/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -2153,10 +2288,10 @@
           "source_id": "opl",
           "source": "Temescal Branch Library",
           "url": "https://oaklandlibrary.bibliocommons.com/v2/events/6b2329df4f94b82ff0529409/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -2187,10 +2322,10 @@
           "source_id": "ikea",
           "source": "IKEA Emeryville",
           "url": "https://www.ikea.com/us/en/stores/events/ikea-emeryville-ca/gnome-in-the-home-scavenger-hunt--e0ddf204-25eb-4cc0-8b87-ad4eae9adc07/",
-          "checked_at": "2026-12-24T20:00:57.263823+00:00"
+          "checked_at": "2026-12-25T16:27:04.031968+00:00"
         }
       ],
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "stale": false,
       "alternate_ids": []
     },
@@ -2241,7 +2376,7 @@
       "title": "Fun Things To Do in the East Bay this Weekend: Dec. 26 – 27",
       "url": "https://www.510families.com/oakland-weekend-picks-for-kids/",
       "published_at": "2026-12-23T17:00:18+00:00",
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "source": "510 Families",
       "source_id": "510",
       "summary": "The weekend again? Every week, Tiffany, mom to three young ones, chooses her favorite activities and events. The post Fun Things To Do in the East Bay this Weekend: Dec. 26 – 27 appeared first on 510 Families .",
@@ -2255,7 +2390,7 @@
       "title": "What Are The Closest Snow Play Trips for Bay Area Families?",
       "url": "https://www.510families.com/5-snow-play-for-bay-area-families/",
       "published_at": "2026-12-21T14:00:33+00:00",
-      "checked_at": "2026-12-24T20:00:57.263823+00:00",
+      "checked_at": "2026-12-25T16:27:04.031968+00:00",
       "source": "510 Families",
       "source_id": "510",
       "summary": "Where to take Bay Area kids to play in the snow? Skip the lifts. Here are five options for kid-friendly snow play with snowshoes or cross-country skis. The post What Are The Closest Snow Play Trips for Bay Area Families? appeared first on 510 Families .",
@@ -2274,54 +2409,13 @@
   "note": "Public, free family listings. Collection is bounded and may miss events. Check organizer details before attending.",
   "collection_summary": {
     "previous_count": 64,
-    "current_count": 64,
-    "added": 0,
+    "current_count": 68,
+    "added": 4,
     "removed_expired": 0,
     "removed_other": 0,
-    "retained_unchecked": 10
+    "retained_unchecked": 11
   },
   "collection_history": [
-    {
-      "generated_at": "2026-12-12T07:07:05.800073+00:00",
-      "event_count": 81,
-      "sources": [
-        {
-          "id": "ikea",
-          "name": "IKEA Emeryville",
-          "state": "ok",
-          "count": 4,
-          "unit": "events"
-        },
-        {
-          "id": "opl",
-          "name": "Temescal Branch Library",
-          "state": "ok",
-          "count": 48,
-          "unit": "events"
-        },
-        {
-          "id": "alamedakids",
-          "name": "Alameda Kids · free family events",
-          "state": "ok",
-          "count": 18,
-          "unit": "events"
-        },
-        {
-          "id": "510",
-          "name": "510 Families · RSS guides",
-          "state": "ok",
-          "count": 2,
-          "unit": "guides"
-        },
-        {
-          "id": "funcheap",
-          "name": "SF Funcheap · East Bay",
-          "state": "ok",
-          "count": 0,
-          "unit": "events"
-        }
-      ]
-    },
     {
       "generated_at": "2026-12-12T16:38:40.641593+00:00",
       "event_count": 81,
@@ -3493,6 +3587,47 @@
           "name": "Alameda Kids · free family events",
           "state": "ok",
           "count": 13,
+          "unit": "events"
+        },
+        {
+          "id": "510",
+          "name": "510 Families · RSS guides",
+          "state": "ok",
+          "count": 2,
+          "unit": "guides"
+        },
+        {
+          "id": "funcheap",
+          "name": "SF Funcheap · East Bay",
+          "state": "ok",
+          "count": 0,
+          "unit": "events"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-25T16:27:04.031968+00:00",
+      "event_count": 68,
+      "sources": [
+        {
+          "id": "ikea",
+          "name": "IKEA Emeryville",
+          "state": "ok",
+          "count": 3,
+          "unit": "events"
+        },
+        {
+          "id": "opl",
+          "name": "Temescal Branch Library",
+          "state": "ok",
+          "count": 52,
+          "unit": "events"
+        },
+        {
+          "id": "alamedakids",
+          "name": "Alameda Kids · free family events",
+          "state": "error",
+          "count": null,
           "unit": "events"
         },
         {
