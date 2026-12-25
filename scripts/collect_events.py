@@ -272,7 +272,13 @@ def parse_ikea(html, source):
             continue
         # The loyalty program's name alone is not evidence of a kids' activity.
         family_text = re.sub(r'\bIKEA\s+Family\b', 'IKEA membership', title+' '+description, flags=re.I)
-        if not FAMILY.search(family_text) or ADULT.search(title+' '+description):
+        # All-ages jar decorating plus paper-star folding is a hands-on craft.
+        # Keep this IKEA-only: loyalty membership and retail jar displays alone
+        # still do not establish a family activity.
+        jar_craft = (re.search(r'\ball ages\b', family_text, re.I)
+                     and re.search(r'\bdecorat\w*\b.{0,80}\bjar\b', family_text, re.I)
+                     and re.search(r'\bfold\b.{0,40}\bstars?\b', family_text, re.I))
+        if not (FAMILY.search(family_text) or jar_craft) or ADULT.search(title+' '+description):
             continue
         # Giveaways alone aren't an activity to plan a family outing around.
         if re.search('giveaway', title, re.I):

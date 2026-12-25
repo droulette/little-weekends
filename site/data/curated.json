@@ -320,5 +320,59 @@
     ],
     "also_listed_at": [],
     "price_basis": "Exact organizer activity lists Free and All ages with parent participation; HohoKid independently lists December 26, 3:30–4pm, free, at Tilden Little Farm."
+  },
+  {
+    "id": "ebparks-tilden-fungus-fair-2027-01-23",
+    "title": "Tilden Fungus Fair",
+    "date": "2027-01-23",
+    "start": "10:00",
+    "end": "16:00",
+    "city": "Berkeley",
+    "venue": "Tilden Nature Area · Environmental Education Center",
+    "price": "Free",
+    "min": null,
+    "max": null,
+    "cat": "Celebrations",
+    "icon": "🍄",
+    "color": "#f0e3ca",
+    "source": "East Bay Regional Park District · organizer and Bay Area Mycological Society",
+    "source_id": "curated",
+    "status": "Organizer and local calendar",
+    "url": "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61056?from_original_cui=true&locale=en-US&onlineSiteId=0",
+    "desc": "Free all-ages family fair with mushroom specimens, expert speakers and artisans inside the Environmental Education Center. Drop in; no registration required. This is an exhibit and learning event. Organizer program #61049. Organizer hours are 10am–4pm; the independent calendar lists a later end.",
+    "checked_at": "2026-12-25T16:24:54Z",
+    "evidence_urls": [
+      "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61056?from_original_cui=true&locale=en-US&onlineSiteId=0",
+      "https://www.ebparks.org/tilden-fungus-fair",
+      "https://www.bayareamushrooms.org/calendar.html"
+    ],
+    "price_basis": "Exact organizer record describes the two-day fair as free and family friendly, with all ages welcome and no registration; independent BAMS calendar confirms both dates."
+  },
+  {
+    "id": "ebparks-tilden-fungus-fair-2027-01-24",
+    "title": "Tilden Fungus Fair",
+    "date": "2027-01-24",
+    "start": "10:00",
+    "end": "16:00",
+    "city": "Berkeley",
+    "venue": "Tilden Nature Area · Environmental Education Center",
+    "price": "Free",
+    "min": null,
+    "max": null,
+    "cat": "Celebrations",
+    "icon": "🍄",
+    "color": "#f0e3ca",
+    "source": "East Bay Regional Park District · organizer and Bay Area Mycological Society",
+    "source_id": "curated",
+    "status": "Organizer and local calendar",
+    "url": "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61057?from_original_cui=true&locale=en-US&onlineSiteId=0",
+    "desc": "Free all-ages family fair with mushroom specimens, expert speakers and artisans inside the Environmental Education Center. Drop in; no registration required. This is an exhibit and learning event. Organizer program #61050. Organizer hours are 10am–4pm; the independent calendar lists a later end.",
+    "checked_at": "2026-12-25T16:24:54Z",
+    "evidence_urls": [
+      "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61057?from_original_cui=true&locale=en-US&onlineSiteId=0",
+      "https://www.ebparks.org/tilden-fungus-fair",
+      "https://www.bayareamushrooms.org/calendar.html"
+    ],
+    "price_basis": "Exact organizer record describes the two-day fair as free and family friendly, with all ages welcome and no registration; independent BAMS calendar confirms both dates."
   }
 ]

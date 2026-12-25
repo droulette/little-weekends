@@ -148,6 +148,33 @@ class CollectTests(unittest.TestCase):
             eventDescription='Gather the entire family to decorate a house. One per IKEA Family membership.')
         self.assertEqual(len(parse_ikea(ikea_html(item),IKEA)),2)
 
+    def test_ikea_all_ages_jar_craft_keeps_distinct_january_sessions(self):
+        item=ikea_fixture()
+        item['eventDetails']['en'].update(eventName='New Years Wishing Jar',
+            eventDescription='IKEA Family members decorate a wishing jar and fold paper stars. This activity is for all ages.')
+        item['timeSlots']=[{'startDate':day+'T13:00:00','endDate':day+'T14:00:00',
+                            'visibilityState':'ACTIVE','registrationSettings':{'maxRegistrationCount':50},
+                            'currentRegistrationCount':13,'registrationClosed':False}
+                           for day in ('2027-01-02','2027-01-08')]
+        events=parse_ikea(ikea_html(item),IKEA)
+        self.assertEqual([(e['date'],e['start'],e['end']) for e in events],
+                         [('2027-01-02','13:00','14:00'),('2027-01-08','13:00','14:00')])
+        self.assertEqual(len({e['id'] for e in events}),2)
+        self.assertTrue(all(e['status']=='Registration required' for e in events))
+        self.assertTrue(all('IKEA Family signup required' in e['desc'] for e in events))
+        item['timeSlots'][0]['currentRegistrationCount']=50
+        item['timeSlots'][1]['registrationClosed']=True
+        self.assertEqual([e['status'] for e in parse_ikea(ikea_html(item),IKEA)],
+                         ['Full · check waitlist','Registration closed'])
+
+    def test_ikea_jar_retail_display_and_adult_only_craft_are_excluded(self):
+        item=ikea_fixture()
+        item['eventDetails']['en'].update(eventName='IKEA Family jar sale',
+            eventDescription='Decorated jar displays and star accessories on sale. Discounts for all ages.')
+        self.assertEqual(parse_ikea(ikea_html(item),IKEA),[])
+        item['eventDetails']['en']['eventDescription']='Decorate a jar and fold paper stars for all ages. Adults only.'
+        self.assertEqual(parse_ikea(ikea_html(item),IKEA),[])
+
     def test_ikea_zero_cost_reservation_does_not_make_paid_buffet_free(self):
         item=ikea_fixture()
         item['eventDetails']['en'].update(
