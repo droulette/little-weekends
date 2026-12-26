@@ -124,7 +124,7 @@
     "cat": "Celebrations",
     "icon": "🎉",
     "color": "#e6e9db",
-    "source": "City of San Leandro · organizer and 510 Families",
+    "source": "City of San Leandro · organizer, Alameda Kids and 510 Families",
     "source_id": "curated",
     "status": "Organizer and local calendar",
     "url": "https://www.sanleandro.org/Calendar.aspx?EID=8215",
@@ -133,13 +133,18 @@
       "https://www.sanleandro.org/Calendar.aspx?EID=8215",
       "https://www.sanleandro.org/979/MLK-Celebration",
       "https://www.510families.com/calendar/dr-martin-luther-king-jr-celebration-2/",
-      "https://sanleandrodaily.com/events/dr-martin-luther-king-jr-celebration-free-2027-01-16"
+      "https://sanleandrodaily.com/events/dr-martin-luther-king-jr-celebration-free-2027-01-16",
+      "https://www.alamedakids.org/san-leandro-dr-martin-luther-king-jr-celebration"
     ],
     "also_listed_at": [
-      "https://www.510families.com/calendar/dr-martin-luther-king-jr-celebration-2/"
+      "https://www.510families.com/calendar/dr-martin-luther-king-jr-celebration-2/",
+      "https://www.alamedakids.org/san-leandro-dr-martin-luther-king-jr-celebration"
     ],
     "price_basis": "City event explicitly states FREE and free and open to all; independent local listings agree.",
-    "checked_at": "2026-12-13T16:46:11.224061+00:00"
+    "checked_at": "2026-12-26T16:50:24Z",
+    "alternate_ids": [
+      "event-86010a58c47e50a520"
+    ]
   },
   {
     "id": "oakland-chinatown-bazaar-2027-01-23",
@@ -374,5 +379,67 @@
       "https://www.bayareamushrooms.org/calendar.html"
     ],
     "price_basis": "Exact organizer record describes the two-day fair as free and family friendly, with all ages welcome and no registration; independent BAMS calendar confirms both dates."
+  },
+  {
+    "id": "ebparks-weaving-together-2026-12-27",
+    "title": "Weaving Together",
+    "date": "2026-12-27",
+    "start": "13:00",
+    "end": "14:00",
+    "city": "Berkeley",
+    "venue": "Tilden Nature Area · meet at Little Farm",
+    "price": "Free",
+    "min": null,
+    "max": null,
+    "cat": "Art & crafts",
+    "icon": "🧶",
+    "color": "#eee2d6",
+    "source": "East Bay Regional Park District · organizer and 510 Families",
+    "source_id": "curated",
+    "status": "Organizer and local calendar",
+    "url": "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/60586?onlineSiteId=0&from_original_cui=true",
+    "desc": "Weave a small wool tapestry on a cardboard loom. Free all-ages drop-in; parent participation required. The organizer says to meet at Little Farm; no specific room is published. No registration required. Program #60579. South Park Drive has a seasonal closure; use another park access route.",
+    "checked_at": "2026-12-26T16:50:24Z",
+    "evidence_urls": [
+      "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/60586?onlineSiteId=0&from_original_cui=true",
+      "https://www.ebparks.org/calendar/day/20261227",
+      "https://www.510families.com/calendar/weaving-together/",
+      "https://www.ebparks.org/parks/tilden-nature-area",
+      "https://www.ebparks.org/alerts-closures/storm-alerts"
+    ],
+    "also_listed_at": [
+      "https://www.510families.com/calendar/weaving-together/"
+    ],
+    "price_basis": "Exact organizer activity displays Free and All Ages; dated 510 Families listing independently confirms free admission with parent participation."
+  },
+  {
+    "id": "east-bay-creative-lab-saturday-2027-01-09",
+    "title": "Saturday at the Lab",
+    "date": "2027-01-09",
+    "start": "10:00",
+    "end": "16:00",
+    "city": "Oakland",
+    "venue": "East Bay Creative Lab · 558 Bellevue Ave.",
+    "price": "Free",
+    "min": null,
+    "max": null,
+    "cat": "Art & crafts",
+    "icon": "🎨",
+    "color": "#eee2d6",
+    "source": "East Bay Creative Lab · organizer and 510 Families",
+    "source_id": "curated",
+    "status": "Organizer and local calendar",
+    "url": "https://eastbaycreativelab.org/saturday-events/",
+    "desc": "Free drop-in art and sensory play, with gallery exhibits and a live reptile feeding at noon. The January 9 session is independently dated by 510 Families. No registration required for this drop-in program; numeric age limits are not published. Parking inside Lakeside Park on Bellevue Avenue costs $5 on Saturdays, per the city; admission to the program is free.",
+    "checked_at": "2026-12-26T16:50:24Z",
+    "evidence_urls": [
+      "https://eastbaycreativelab.org/saturday-events/",
+      "https://www.510families.com/calendar/saturday-at-the-lab-2/",
+      "https://www.oaklandca.gov/Community/Parks-Facilities/Parks/Lakeside-Park"
+    ],
+    "also_listed_at": [
+      "https://www.510families.com/calendar/saturday-at-the-lab-2/"
+    ],
+    "price_basis": "Organizer lists free Saturday drop-in programming, corroborated by the exact January 9 local-calendar listing. Optional city parking is separate."
   }
 ]
