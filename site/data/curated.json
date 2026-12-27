@@ -296,37 +296,6 @@
     "price_basis": "Exact organizer activity displays Free, all ages and a drop-in program; 510 Families independently lists the December 27 session as free with parent participation."
   },
   {
-    "id": "ebparks-good-night-farm-2026-12-26",
-    "title": "Good Night Farm",
-    "date": "2026-12-26",
-    "start": "15:30",
-    "end": "16:00",
-    "city": "Berkeley",
-    "venue": "Tilden Little Farm · meet at the pig pen",
-    "price": "Free",
-    "min": null,
-    "max": null,
-    "cat": "Stories & play",
-    "icon": "🐷",
-    "color": "#dce8dd",
-    "source": "East Bay Regional Park District · organizer and HohoKid",
-    "source_id": "curated",
-    "status": "Organizer and local calendar",
-    "url": "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/60557?from_original_cui=true&onlineSiteId=0&locale=en-US",
-    "desc": "Help naturalist staff close Little Farm and meet the animals. Free all-ages drop-in; parent participation required. Meet at the pig pen. Staff supply animal food: do not bring food. No registration required. Activities depend on animal needs, weather and season. Rain is forecast; check organizer and park alerts before travel. South Park Drive has its seasonal closure. Organizer program #60550. Separate from December 27 and January 3.",
-    "checked_at": "2026-12-24T16:31:50Z",
-    "evidence_urls": [
-      "https://www.ebparks.org/calendar/day/20261226",
-      "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/60557?from_original_cui=true&onlineSiteId=0&locale=en-US",
-      "https://hohokid.com/activity/a1138-good-night-farm",
-      "https://www.ebparks.org/alerts-closures/storm-alerts",
-      "https://www.ebparks.org/alerts-closures",
-      "https://www.ebparks.org/parks/tilden-nature-area"
-    ],
-    "also_listed_at": [],
-    "price_basis": "Exact organizer activity lists Free and All ages with parent participation; HohoKid independently lists December 26, 3:30–4pm, free, at Tilden Little Farm."
-  },
-  {
     "id": "ebparks-tilden-fungus-fair-2027-01-23",
     "title": "Tilden Fungus Fair",
     "date": "2027-01-23",
@@ -441,5 +410,34 @@
       "https://www.510families.com/calendar/saturday-at-the-lab-2/"
     ],
     "price_basis": "Organizer lists free Saturday drop-in programming, corroborated by the exact January 9 local-calendar listing. Optional city parking is separate."
+  },
+  {
+    "id": "chabot-free-telescope-viewing-2027-01-16",
+    "title": "Free Telescope Viewing at Chabot",
+    "date": "2027-01-16",
+    "start": "19:30",
+    "end": "22:30",
+    "city": "Oakland",
+    "venue": "Chabot Space & Science Center · outside Observation Deck gate · 10000 Skyline Blvd.",
+    "price": "Free",
+    "min": null,
+    "max": null,
+    "cat": "Stories & play",
+    "icon": "🔭",
+    "color": "#dce8dd",
+    "source": "Chabot Space & Science Center · organizer and Mommy Poppins",
+    "source_id": "curated",
+    "status": "Organizer and local calendar",
+    "url": "https://chabotspace.org/calendar/sci-fi-night-a-space-odyssey/",
+    "desc": "Late-evening outdoor telescope viewing, 7:30–10:30pm, weather permitting. Enter through the outside Observation Deck gate. This free public viewing is separate from the paid 18+ film; museum, exhibits and planetarium admission are not included. Numeric age limits are not published. Rain, clouds or humidity can close telescopes: check chabotspace.org/weather-information/ before travel. The organizer lists free parking in the adjacent garage.",
+    "checked_at": "2026-12-27T16:45:19Z",
+    "evidence_urls": [
+      "https://chabotspace.org/calendar/sci-fi-night-a-space-odyssey/",
+      "https://chabotspace.org/free-telescope-viewings/",
+      "https://mommypoppins.com/san-francisco-bay-area-kids/event/events/telescope-viewing-at-chabot-space-and-science-center",
+      "https://chabotspace.org/weather-information/",
+      "https://chabotspace.org/visit/plan-your-visit/"
+    ],
+    "price_basis": "The dated January 16 organizer page explicitly provides free public telescope viewing via the outside deck gate, separately from paid film admission. Independent Mommy Poppins family calendar corroborates the free public viewing program."
   }
 ]
