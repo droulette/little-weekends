@@ -70,7 +70,7 @@
     "status": "Organizer and local calendar",
     "url": "https://museumca.org/first-sundays/",
     "desc": "Explore California art, history and natural-science galleries during free family admission, 11am–5pm. The museum recommends advance tickets; current entry-time availability was not checked. Food, shopping and parking cost extra. The current organizer policy includes special exhibitions; Funcheap still mentions an older surcharge. Numeric age bounds for this general museum outing are not published.",
-    "checked_at": "2026-12-15T16:39:31.648412+00:00",
+    "checked_at": "2026-12-28T16:45:59Z",
     "evidence_urls": [
       "https://museumca.org/first-sundays/",
       "https://museumca.org/visit/",
@@ -100,7 +100,7 @@
     "status": "Organizer and local calendar",
     "url": "https://www.homedepot.com/l/Emeryville/CA/Emeryville/94608/627",
     "desc": "Build a wooden claw machine bank at Home Depot Emeryville, January 2, 9am–noon, while supplies last. Sparqkids lists ages 5–12 with a parent or guardian and corroborates the exact store, date and free workshop. Choose Emeryville when checking registration; availability has not been verified.",
-    "checked_at": "2026-12-18T16:21:40.175505+00:00",
+    "checked_at": "2026-12-28T16:45:59Z",
     "price_basis": "Exact Emeryville store page calls this a free Kids Workshop; independent Sparqkids lists the same free local session with parent or guardian accompaniment.",
     "evidence_urls": [
       "https://www.homedepot.com/l/Emeryville/CA/Emeryville/94608/627",
@@ -266,36 +266,6 @@
     "price_basis": "Exact organizer activity displays Free, all ages and a drop-in program; 510 Families independently lists the January 3 session as free with parent participation."
   },
   {
-    "id": "ebparks-good-night-farm-2026-12-27",
-    "title": "Good Night Farm",
-    "date": "2026-12-27",
-    "start": "15:30",
-    "end": "16:00",
-    "city": "Berkeley",
-    "venue": "Tilden Little Farm · meet at the pig pen",
-    "price": "Free",
-    "min": null,
-    "max": null,
-    "cat": "Stories & play",
-    "icon": "🐷",
-    "color": "#dce8dd",
-    "source": "East Bay Regional Park District · organizer and 510 Families",
-    "source_id": "curated",
-    "status": "Organizer and local calendar",
-    "url": "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/60558?from_original_cui=true&onlineSiteId=0&locale=en-US",
-    "desc": "Help naturalist staff close Little Farm and meet the animals. Free all-ages drop-in; parent participation required. Meet at the pig pen. Animal food is provided by staff only: do not bring food. Activities vary with animal needs, weather and season. No registration required. Organizer program #60551. This is the December 27 session, separate from January 3.",
-    "checked_at": "2026-12-23T16:55:25Z",
-    "evidence_urls": [
-      "https://www.ebparks.org/calendar/day/20261227",
-      "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/60558?from_original_cui=true&onlineSiteId=0&locale=en-US",
-      "https://www.510families.com/calendar/goodnight-farm-6/"
-    ],
-    "also_listed_at": [
-      "https://www.510families.com/calendar/goodnight-farm-6/"
-    ],
-    "price_basis": "Exact organizer activity displays Free, all ages and a drop-in program; 510 Families independently lists the December 27 session as free with parent participation."
-  },
-  {
     "id": "ebparks-tilden-fungus-fair-2027-01-23",
     "title": "Tilden Fungus Fair",
     "date": "2027-01-23",
@@ -348,38 +318,6 @@
       "https://www.bayareamushrooms.org/calendar.html"
     ],
     "price_basis": "Exact organizer record describes the two-day fair as free and family friendly, with all ages welcome and no registration; independent BAMS calendar confirms both dates."
-  },
-  {
-    "id": "ebparks-weaving-together-2026-12-27",
-    "title": "Weaving Together",
-    "date": "2026-12-27",
-    "start": "13:00",
-    "end": "14:00",
-    "city": "Berkeley",
-    "venue": "Tilden Nature Area · meet at Little Farm",
-    "price": "Free",
-    "min": null,
-    "max": null,
-    "cat": "Art & crafts",
-    "icon": "🧶",
-    "color": "#eee2d6",
-    "source": "East Bay Regional Park District · organizer and 510 Families",
-    "source_id": "curated",
-    "status": "Organizer and local calendar",
-    "url": "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/60586?onlineSiteId=0&from_original_cui=true",
-    "desc": "Weave a small wool tapestry on a cardboard loom. Free all-ages drop-in; parent participation required. The organizer says to meet at Little Farm; no specific room is published. No registration required. Program #60579. South Park Drive has a seasonal closure; use another park access route.",
-    "checked_at": "2026-12-26T16:50:24Z",
-    "evidence_urls": [
-      "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/60586?onlineSiteId=0&from_original_cui=true",
-      "https://www.ebparks.org/calendar/day/20261227",
-      "https://www.510families.com/calendar/weaving-together/",
-      "https://www.ebparks.org/parks/tilden-nature-area",
-      "https://www.ebparks.org/alerts-closures/storm-alerts"
-    ],
-    "also_listed_at": [
-      "https://www.510families.com/calendar/weaving-together/"
-    ],
-    "price_basis": "Exact organizer activity displays Free and All Ages; dated 510 Families listing independently confirms free admission with parent participation."
   },
   {
     "id": "east-bay-creative-lab-saturday-2027-01-09",
