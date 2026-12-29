@@ -377,5 +377,64 @@
       "https://chabotspace.org/visit/plan-your-visit/"
     ],
     "price_basis": "The dated January 16 organizer page explicitly provides free public telescope viewing via the outside deck gate, separately from paid film admission. Independent Mommy Poppins family calendar corroborates the free public viewing program."
+  },
+  {
+    "id": "jack-london-square-year-of-goat-2027-02-06",
+    "title": "Year of the Goat Waterfront Celebration",
+    "date": "2027-02-06",
+    "start": "13:00",
+    "end": "15:00",
+    "city": "Oakland",
+    "venue": "Jack London Square · outdoor plaza near Scott’s Seafood",
+    "price": "Free",
+    "min": null,
+    "max": null,
+    "cat": "Celebrations",
+    "icon": "🎉",
+    "color": "#e6e9db",
+    "source": "Jack London Square · organizer and 510 Families",
+    "source_id": "curated",
+    "status": "Organizer and local calendar",
+    "url": "https://jacklondonsquare.com/events/jack-london-sq-lunar-new-year-celebration-the-year-of-the-goat",
+    "desc": "Free family Lunar New Year celebration with lion dancers, Chinese dance, martial arts and a children's craft. Meet in the outdoor plaza near Scott’s Seafood. Individual performance times, craft availability, numeric age limits and registration availability are not published. Parking is separate; no free-parking claim. This February 6 event is separate from January’s Chinatown Bazaar.",
+    "checked_at": "2026-12-29T16:08:05Z",
+    "evidence_urls": [
+      "https://jacklondonsquare.com/events/jack-london-sq-lunar-new-year-celebration-the-year-of-the-goat",
+      "https://www.510families.com/calendar/lunar-new-year-celebration-4/"
+    ],
+    "also_listed_at": [
+      "https://www.510families.com/calendar/lunar-new-year-celebration-4/"
+    ],
+    "price_basis": "Dated 510 Families listing explicitly says Free for the public family celebration; live organizer page corroborates Saturday February 6, 1–3pm and the listed family activities."
+  },
+  {
+    "id": "ebparks-black-conservationists-2027-02-06",
+    "title": "Get to Know Black Conservationists",
+    "date": "2027-02-06",
+    "start": "10:00",
+    "end": "14:00",
+    "city": "Castro Valley",
+    "venue": "Lake Chabot Regional Park · Marina Entrance · 17600 Lake Chabot Rd.",
+    "price": "Free",
+    "min": null,
+    "max": null,
+    "cat": "Stories & play",
+    "icon": "🐟",
+    "color": "#dce8dd",
+    "source": "East Bay Regional Park District · organizer and gokidbay",
+    "source_id": "curated",
+    "status": "Organizer and local calendar",
+    "url": "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61324?from_original_cui=true&locale=en-US&onlineSiteId=0",
+    "desc": "Free drop-in naturalist program about Black conservationists and local aquatic species, with a freshwater aquarium on wheels. Meet near the marina entrance. No registration required. Rain cancels. Marina-lot parking costs $5 per vehicle, separate from free program admission. Numeric age bounds stay unknown. Organizer program #61317.",
+    "checked_at": "2026-12-29T16:08:05Z",
+    "evidence_urls": [
+      "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61324?from_original_cui=true&locale=en-US&onlineSiteId=0",
+      "https://www.ebparks.org/parks/lake-chabot",
+      "https://gokidbay.com/events/0c6215cd-3c0d-4a5b-b074-2aab4b7c3267/get-to-know-black-conservationists"
+    ],
+    "also_listed_at": [
+      "https://gokidbay.com/events/0c6215cd-3c0d-4a5b-b074-2aab4b7c3267/get-to-know-black-conservationists"
+    ],
+    "price_basis": "Exact organizer activity lists Free, All Ages and Drop-In Program; independent local calendar confirms free drop-in participation. Park page separately lists $5 vehicle parking."
   }
 ]
