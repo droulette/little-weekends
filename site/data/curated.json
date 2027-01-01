@@ -1,27 +1,5 @@
 [
   {
-    "id": "ikea-gnomes",
-    "title": "Gnome in the Home scavenger hunt",
-    "date": "2026-11-01",
-    "start": "10:00",
-    "end": "18:00",
-    "city": "Emeryville",
-    "venue": "IKEA Emeryville · 4400 Shellmound St",
-    "price": "Free",
-    "min": null,
-    "max": null,
-    "cat": "Art & crafts",
-    "icon": "🎨",
-    "color": "#f4e8b7",
-    "source": "IKEA Emeryville",
-    "status": "Confirm local participation",
-    "url": "https://www.ikea.com/us/en/stores/events/ikea-emeryville-ca/gnome-in-the-home-scavenger-hunt--e0ddf204-25eb-4cc0-8b87-ad4eae9adc07/",
-    "desc": "Free ongoing showroom scavenger hunt listed on the Emeryville calendar, November 1–December 31. No registration required. Visit during store hours; holiday closures apply. The description mentions another store, so confirm locally.",
-    "endDate": "2026-12-31",
-    "source_id": "curated",
-    "checked_at": "2026-11-03T20:00:00Z"
-  },
-  {
     "id": "mountain-view-circle-lights-2026",
     "title": "Holiday Circle of Lights",
     "date": "2026-12-01",
@@ -160,15 +138,17 @@
     "cat": "Celebrations",
     "icon": "🎉",
     "color": "#e6e9db",
-    "source": "Oakland Chinatown Chamber · organizer and Funcheap",
+    "source": "Oakland Chinatown Chamber · organizer, Visit Oakland and Funcheap",
     "source_id": "curated",
     "status": "Organizer and local calendar",
     "url": "https://business.oaklandchinatownchamber.org/calendar/Details/35th-annual-lunar-new-year-bazaar-1954704?sourceTypeId=Website",
-    "desc": "Free admission to a community Lunar New Year bazaar with cultural performances, local vendors and entertainment. Runs January 23–24, 10am–5pm each day. Food and vendor purchases are optional. Street location follows the organizer; Funcheap uses a generic Chinatown address. Unknown age bounds and general admission registration availability.",
-    "checked_at": "2026-12-14T16:42:16.537473+00:00",
+    "desc": "Free community Lunar New Year bazaar, January 23–24, 10am–5pm each day, with cultural performances, local vendors and entertainment. Food and vendor purchases are optional. Streets of 8th, 9th and Franklin follow the organizer. Organizer recommends 12th Street BART, exiting at 11th Street. Numeric age limits, individual performance times and admission registration availability are not published.",
+    "checked_at": "2027-01-01T16:47:47Z",
     "evidence_urls": [
       "https://business.oaklandchinatownchamber.org/calendar/Details/35th-annual-lunar-new-year-bazaar-1954704?sourceTypeId=Website",
-      "https://sf.funcheap.com/oakland-chinatown-35th-lunar-year-bazaar/"
+      "https://sf.funcheap.com/oakland-chinatown-35th-lunar-year-bazaar/",
+      "https://www.visitoakland.com/event/35th-oakland-chinatown-lunar-new-year-bazaar/36278/",
+      "https://www.oaklandchinatownchamber.org/lunar-new-year-bazaar"
     ],
     "also_listed_at": [
       "https://sf.funcheap.com/oakland-chinatown-35th-lunar-year-bazaar/"
@@ -189,15 +169,17 @@
     "cat": "Celebrations",
     "icon": "🎉",
     "color": "#e6e9db",
-    "source": "Oakland Chinatown Chamber · organizer and Funcheap",
+    "source": "Oakland Chinatown Chamber · organizer, Visit Oakland and Funcheap",
     "source_id": "curated",
     "status": "Organizer and local calendar",
     "url": "https://business.oaklandchinatownchamber.org/calendar/Details/35th-annual-lunar-new-year-bazaar-1954704?sourceTypeId=Website",
-    "desc": "Free admission to a community Lunar New Year bazaar with cultural performances, local vendors and entertainment. Runs January 23–24, 10am–5pm each day. Food and vendor purchases are optional. Street location follows the organizer; Funcheap uses a generic Chinatown address. Unknown age bounds and general admission registration availability.",
-    "checked_at": "2026-12-14T16:42:16.537473+00:00",
+    "desc": "Free community Lunar New Year bazaar, January 23–24, 10am–5pm each day, with cultural performances, local vendors and entertainment. Food and vendor purchases are optional. Streets of 8th, 9th and Franklin follow the organizer. Organizer recommends 12th Street BART, exiting at 11th Street. Numeric age limits, individual performance times and admission registration availability are not published.",
+    "checked_at": "2027-01-01T16:47:47Z",
     "evidence_urls": [
       "https://business.oaklandchinatownchamber.org/calendar/Details/35th-annual-lunar-new-year-bazaar-1954704?sourceTypeId=Website",
-      "https://sf.funcheap.com/oakland-chinatown-35th-lunar-year-bazaar/"
+      "https://sf.funcheap.com/oakland-chinatown-35th-lunar-year-bazaar/",
+      "https://www.visitoakland.com/event/35th-oakland-chinatown-lunar-new-year-bazaar/36278/",
+      "https://www.oaklandchinatownchamber.org/lunar-new-year-bazaar"
     ],
     "also_listed_at": [
       "https://sf.funcheap.com/oakland-chinatown-35th-lunar-year-bazaar/"
@@ -436,5 +418,67 @@
       "https://gokidbay.com/events/0c6215cd-3c0d-4a5b-b074-2aab4b7c3267/get-to-know-black-conservationists"
     ],
     "price_basis": "Exact organizer activity lists Free, All Ages and Drop-In Program; independent local calendar confirms free drop-in participation. Park page separately lists $5 vehicle parking."
+  },
+  {
+    "id": "ebparks-cafecito-kings-of-forest-2027-01-03",
+    "title": "Cafecito in Nature: Kings of the Forest / Los Reyes del Bosque",
+    "date": "2027-01-03",
+    "start": "09:00",
+    "end": "10:30",
+    "city": "Berkeley",
+    "venue": "Tilden Nature Area · meet in front of the Environmental Education Center",
+    "price": "Free",
+    "min": null,
+    "max": null,
+    "cat": "Stories & play",
+    "icon": "🐦",
+    "color": "#dce8dd",
+    "source": "East Bay Regional Park District · organizer and gokidbay",
+    "source_id": "curated",
+    "status": "Organizer and local calendar",
+    "url": "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61063?from_original_cui=true&locale=en-US&onlineSiteId=0",
+    "desc": "Free bilingual naturalist-led Three Kings bird walk; drop in, no registration required. Mixed ages; numeric age limits unknown. Variable natural dirt/stone terrain, 0.5–2 miles, with 0–500 feet of elevation change. Meet in front of the Environmental Education Center. Rain is forecast; check organizer and park alerts before travel. South Park Drive is seasonally closed; use another access route. Program #61056; exact activity URL /61063.",
+    "checked_at": "2027-01-01T16:47:47Z",
+    "evidence_urls": [
+      "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61063?from_original_cui=true&locale=en-US&onlineSiteId=0",
+      "https://gokidbay.com/events/0eaea8f9-f6c4-430c-8857-55fe55062385/cafecito-in-nature-kings-of-the-forest-los-reyes-del-bosque",
+      "https://www.ebparks.org/parks/tilden-nature-area",
+      "https://www.ebparks.org/alerts-closures/storm-alerts"
+    ],
+    "also_listed_at": [
+      "https://gokidbay.com/events/0eaea8f9-f6c4-430c-8857-55fe55062385/cafecito-in-nature-kings-of-the-forest-los-reyes-del-bosque"
+    ],
+    "price_basis": "Exact January 3 organizer record lists Free and All ages with a drop-in program; independent local calendar confirms the free family outing."
+  },
+  {
+    "id": "omca-first-sunday-2027-02-07",
+    "title": "OMCA Free First Sunday",
+    "date": "2027-02-07",
+    "start": "11:00",
+    "end": "17:00",
+    "city": "Oakland",
+    "venue": "Oakland Museum of California · 1000 Oak Street",
+    "price": "Free",
+    "min": null,
+    "max": null,
+    "cat": "Stories & play",
+    "icon": "🏛️",
+    "color": "#dce8dd",
+    "source": "Oakland Museum of California · organizer and Funcheap",
+    "source_id": "curated",
+    "status": "Organizer and local calendar",
+    "url": "https://museumca.org/first-sundays/",
+    "desc": "Free galleries and all special exhibitions under the current museum policy; Funcheap still mentions an older $6 surcharge. Advance admission reservations encouraged; limited walk-up admission is first come, first served. Ticket stock not verified. Parking, food and shopping cost extra. Optional free Architecture Walk and Talk, 1–2pm, begins near the Mid Level ticketing desk; the tour itself needs no reservation or ticket. Numeric age limits unknown.",
+    "checked_at": "2027-01-01T16:47:47Z",
+    "evidence_urls": [
+      "https://museumca.org/first-sundays/",
+      "https://museumca.org/visit/",
+      "https://sf.funcheap.com/oakland-museum-of-californias-free-first-sundays-omca-64/",
+      "https://museumca.org/event/omca-architecture-walk-and-talk-6/2027-02-07/"
+    ],
+    "also_listed_at": [
+      "https://sf.funcheap.com/oakland-museum-of-californias-free-first-sundays-omca-64/"
+    ],
+    "price_basis": "Current organizer policy explicitly offers free first-Sunday admission for everyone including special exhibitions; independent dated calendar corroborates February 7 and 11am–5pm hours. Follow current organizer over its older surcharge."
   }
 ]
