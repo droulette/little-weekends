@@ -1,35 +1,5 @@
 [
   {
-    "id": "mountain-view-circle-lights-2026",
-    "title": "Holiday Circle of Lights",
-    "date": "2026-12-01",
-    "endDate": "2027-01-01",
-    "start": "17:00",
-    "end": "21:00",
-    "ongoing": true,
-    "hoursLabel": "Daily 5–9pm",
-    "city": "Oakland",
-    "venue": "Mountain View Cemetery · 5000 Piedmont Avenue",
-    "price": "Free",
-    "min": null,
-    "max": null,
-    "cat": "Celebrations",
-    "icon": "✨",
-    "color": "#f0e3ca",
-    "source": "Mountain View Cemetery · organizer and Bay Area Parent",
-    "source_id": "curated",
-    "status": "Organizer and local calendar",
-    "url": "https://www.mountainviewcemetery.org/events/18th-holiday-circle-of-lights",
-    "desc": "Free outdoor holiday light display daily December 1–January 1, 5–9pm, starting at the front fountain. Features whimsical scenes, illuminated trees and buildings. The organizer explicitly says there is no charge; Bay Area Parent independently confirms the current season, hours and address. Numeric age bounds and registration availability are not published.",
-    "evidence_urls": [
-      "https://www.mountainviewcemetery.org/events/18th-holiday-circle-of-lights",
-      "https://www.bayareaparent.com/holiday-lights/",
-      "https://www.510families.com/holiday-lights-oakland/"
-    ],
-    "price_basis": "Organizer explicitly states no charge; Bay Area Parent independently lists FREE admission in its November 20, 2026 guide.",
-    "checked_at": "2026-12-12T16:37:07.973394+00:00"
-  },
-  {
     "id": "omca-first-sunday-2027-01-03",
     "title": "OMCA Free First Sunday",
     "date": "2027-01-03",
@@ -205,7 +175,7 @@
     "status": "Organizer and local calendar",
     "url": "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61434?from_original_cui=true&locale=en-US&onlineSiteId=0",
     "desc": "Free all-ages naturalist walk to look for overwintering ladybugs. Drop in at Canyon Meadow Staging Area; no registration required. About three mostly flat miles round trip, roughly 100 feet of elevation gain: consider the distance for younger walkers. Rain or shine; no dogs. Organizer program #61427. This is the January 9 walk, separate from December 19.",
-    "checked_at": "2026-12-17T16:07:23.990572+00:00",
+    "checked_at": "2027-01-02T16:50:45Z",
     "evidence_urls": [
       "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61434?from_original_cui=true&locale=en-US&onlineSiteId=0",
       "https://gokidbay.com/events/4a3fb0e9-eeed-4f25-a9ad-6556ee6ee33e/lovely-ladybugs",
@@ -236,7 +206,7 @@
     "status": "Organizer and local calendar",
     "url": "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61300?from_original_cui=true&locale=en-US&onlineSiteId=0",
     "desc": "Help naturalist staff close Little Farm and meet the animals. Free all-ages drop-in; parent participation required. Meet at the pig pen. Animal food is provided by staff only: do not bring food. Activities vary with animal needs, weather and season. No registration required. Organizer program #61293. South Park Drive has its seasonal closure; use another access route.",
-    "checked_at": "2026-12-22T16:54:14Z",
+    "checked_at": "2027-01-02T16:50:45Z",
     "evidence_urls": [
       "https://anc.apm.activecommunities.com/ebparks/activity/search/detail/61300?from_original_cui=true&locale=en-US&onlineSiteId=0",
       "https://www.510families.com/calendar/goodnight-farm-7/",
